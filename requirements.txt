@@ -1,0 +1,20 @@
+# Démo (demo.py)
+ultralytics>=8.3        # YOLO11 (testé avec 8.4)
+opencv-python>=4.8
+numpy
+
+# Notebook complet (déjà présents dans l'image Kaggle, sauf Ultralytics que le notebook installe)
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+tensorflow
+torch
+torchvision
+joblib
+pyyaml
+
+# Partie MLOps (installés par le notebook dans un environnement isolé)
+# evidently>=0.7
+# mlflow
