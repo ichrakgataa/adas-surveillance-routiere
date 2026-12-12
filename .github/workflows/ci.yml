@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Vérifier la syntaxe des scripts
+        run: python -m py_compile demo.py mlops/detect_drift.py mlops/log_experiments.py
+      - name: Vérifier que le notebook est un JSON valide
+        run: python -c "import json; nb = json.load(open('projet_cv401.ipynb')); print(len(nb['cells']), 'cellules')"
+      - name: Tester la démo sur une image
+        run: |
+          pip install -q "ultralytics>=8.3" opencv-python-headless
+          python -c "import cv2, numpy as np; cv2.imwrite('test.jpg', np.full((720, 1280, 3), 90, np.uint8))"
+          python demo.py --source test.jpg --out demo_output
