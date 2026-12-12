@@ -100,7 +100,6 @@ docs/                     rapport (PDF)
 
 ## Équipe et usage de l'IA
 
-- **GATAA Ichrak** : M1 à M5, extensions, MLOps, exécutions, analyse, rapport, présentation.
-- **GUERMASSI Khadija** : aucune contribution au code, aux expériences ni au rapport (a cessé de participer au projet).
+Groupe IRM_2-1 : GATAA Ichrak, GUERMASSI Khadija.
 
 Le code et la rédaction ont été réalisés avec l'aide d'un assistant IA (Claude, Anthropic). Les choix de méthode, les exécutions et la vérification des résultats sont les nôtres.
