@@ -1,0 +1,5 @@
+condition,VP,FP,FN,précision,rappel,F1
+jour (réel),106,57,93,0.65,0.533,0.586
+nuit (simulée),129,29,70,0.816,0.648,0.723
+pluie (simulée),71,126,128,0.36,0.357,0.359
+brouillard (simulé),131,42,68,0.757,0.658,0.704

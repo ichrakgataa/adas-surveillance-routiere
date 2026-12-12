@@ -1,0 +1,4 @@
+tranche,usagers,erreur_LiDAR_mediane_m,erreur_camera_seule_mediane_m
+< 10 m,45,0.08,0.83
+10-20 m,27,0.05,1.07
+20-35 m,14,0.1,1.69

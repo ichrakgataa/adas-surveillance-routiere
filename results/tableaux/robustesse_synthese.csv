@@ -1,0 +1,5 @@
+module,jour (réel),nuit (réelle),nuit (simulée),circulation dense (réelle),pluie (simulée),brouillard (simulé),flou de bougé
+M2 voies,0.586,,0.723,,0.359,0.704,
+M3 panneaux (CNN),0.979,,0.895,,0.95,0.95,0.902
+M4 piétons (YOLO11n),0.641,0.599,,0.696,0.638,0.628,
+M4 piétons (fenêtre glissante),0.121,0.094,,0.122,0.121,0.128,

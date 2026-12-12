@@ -1,0 +1,4 @@
+méthode,usagers,trouvés,fausses_alarmes,ms_par_image,vignettes_par_image,rappel,précision
+fenêtre glissante (M4),254,91,151,456.5,522.5,0.358,0.376
+"fusion LiDAR, seuil 0.85",254,49,21,277.3,15.5,0.193,0.7
+"fusion LiDAR, seuil 0.5",254,86,104,277.3,15.5,0.339,0.453

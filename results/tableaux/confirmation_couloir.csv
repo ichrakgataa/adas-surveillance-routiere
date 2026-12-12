@@ -1,0 +1,3 @@
+version,séquences,VP,FP,FN,images,rappel couloir,fausses alertes couloir / image
+brut (chaque image),"10, 11, 13",2575,792,677,2304,0.792,0.344
+retenu : 2 sur 3 + maintien 2 img,"10, 11, 13",2570,497,682,2304,0.79,0.216

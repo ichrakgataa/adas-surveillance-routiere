@@ -1,0 +1,9 @@
+jeu,comparaison,écart F1,IC95 bas,IC95 haut,écart net (IC sans 0)
+test,jour (réel) − nuit (réelle),0.041,-0.01,0.092,non
+test,jour (réel) − circulation dense (réelle),-0.055,-0.093,-0.018,oui
+test,jour (réel) − pluie (simulée),0.002,-0.042,0.045,non
+test,jour (réel) − brouillard (simulé),0.012,-0.038,0.061,non
+réel,"jour, temps clair (témoin) − nuit, temps clair",0.043,-0.007,0.091,non
+réel,"jour, temps clair (témoin) − pluie, jour",0.025,-0.025,0.074,non
+réel,"jour, temps clair (témoin) − pluie, nuit",0.063,0.002,0.122,oui
+réel,"jour, temps clair (témoin) − neige, jour",0.027,-0.018,0.073,non

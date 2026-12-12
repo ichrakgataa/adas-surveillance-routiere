@@ -1,0 +1,8 @@
+module,métrique,en production (champion),valeur champion,candidat (challenger),valeur candidat,décision
+M3 panneaux,accuracy (test),HOG + SVM,0.923,CNN,0.985,ACCEPTÉ : commit + enregistrement MLflow + déploiement
+M3 panneaux,"accuracy, pire condition",HOG + SVM,0.748,CNN,0.928,ACCEPTÉ : commit + enregistrement MLflow + déploiement
+M4 piétons,F1 (20 scènes),fenêtre glissante avant HNM,0.139,après hard negative mining,0.21,ACCEPTÉ : commit + enregistrement MLflow + déploiement
+M4 piétons,F1 (test),fenêtre glissante,0.137,YOLO11n retenu,0.654,ACCEPTÉ : commit + enregistrement MLflow + déploiement
+M4 piétons,rappel des piétons éloignés,fenêtre glissante,0.001,YOLO11n retenu,0.704,ACCEPTÉ : commit + enregistrement MLflow + déploiement
+M4 piétons,rappel des piétons proches (≥ 100 px),fenêtre glissante,0.451,YOLO11n retenu,0.905,ACCEPTÉ : commit + enregistrement MLflow + déploiement
+Apprentissage actif,accuracy (test dégradé),modèle de départ,0.726,réentraîné (incertitude),0.842,ACCEPTÉ : commit + enregistrement MLflow + déploiement

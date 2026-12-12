@@ -1,0 +1,10 @@
+horizon_s,methode,erreur médiane (hauteurs),IC95 bas,IC95 haut
+0.5,immobile,0.133,0.115,0.152
+0.5,"Kalman + CMC, vitesse constante",0.094,0.087,0.104
+0.5,"Kalman + CMC, vitesse amortie (a = 0.92)",0.099,0.089,0.109
+1.0,immobile,0.231,0.197,0.274
+1.0,"Kalman + CMC, vitesse constante",0.171,0.156,0.19
+1.0,"Kalman + CMC, vitesse amortie (a = 0.92)",0.181,0.159,0.211
+2.0,immobile,0.406,0.323,0.499
+2.0,"Kalman + CMC, vitesse constante",0.366,0.322,0.412
+2.0,"Kalman + CMC, vitesse amortie (a = 0.92)",0.351,0.282,0.433

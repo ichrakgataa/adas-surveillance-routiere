@@ -1,0 +1,11 @@
+séquence,caméra,version,VP,FP,FN,images,précision,rappel,F1,coût,fausses alertes / image
+MOT17-04-FRCNN,fixe,brut (chaque image),23067,6633,24490,1050,0.777,0.485,0.597,129083,6.317
+MOT17-04-FRCNN,fixe,retenu : 2 sur 3 + maintien 2 img,22047,5041,25510,1050,0.814,0.464,0.591,132591,4.801
+MOT17-09-FRCNN,fixe,brut (chaque image),3803,2131,1522,525,0.641,0.714,0.676,9741,4.059
+MOT17-09-FRCNN,fixe,retenu : 2 sur 3 + maintien 2 img,3764,1384,1561,525,0.731,0.707,0.719,9189,2.636
+MOT17-10-FRCNN,mobile,brut (chaque image),9407,5943,3432,654,0.613,0.733,0.667,23103,9.087
+MOT17-10-FRCNN,mobile,retenu : 2 sur 3 + maintien 2 img,9231,3890,3608,654,0.704,0.719,0.711,21930,5.948
+MOT17-11-FRCNN,mobile,brut (chaque image),6467,7329,2969,900,0.469,0.685,0.557,22174,8.143
+MOT17-11-FRCNN,mobile,retenu : 2 sur 3 + maintien 2 img,6269,4643,3167,900,0.575,0.664,0.616,20478,5.159
+MOT17-13-FRCNN,mobile (bus),brut (chaque image),7829,5050,3813,750,0.608,0.672,0.639,24115,6.733
+MOT17-13-FRCNN,mobile (bus),retenu : 2 sur 3 + maintien 2 img,7436,3035,4206,750,0.71,0.639,0.673,24065,4.047

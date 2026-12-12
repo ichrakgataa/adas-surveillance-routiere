@@ -1,0 +1,6 @@
+bruit,sans filtre,gaussien 5x5 fixe,médian 3x3 fixe,adaptatif (le nôtre)
+aucun bruit,99.0,31.62,32.98,92.11
+gaussien σ=10,28.51,30.83,30.81,32.1
+gaussien σ=25,21.1,28.15,26.69,28.15
+sel/poivre 2%,21.36,28.57,32.84,32.84
+sel/poivre 8%,15.33,24.17,32.14,32.14

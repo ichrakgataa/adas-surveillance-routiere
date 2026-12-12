@@ -1,0 +1,4 @@
+stratégie,accuracy au départ,accuracy finale,gain,écart-type final,graines,images annotées,part d'images dégradées choisies
+aléatoire,0.726,0.826,0.1,0.006,5,1200,0.8
+incertitude,0.726,0.842,0.116,0.0,5,1200,0.82
+mixte,0.726,0.835,0.109,0.005,5,1200,0.82

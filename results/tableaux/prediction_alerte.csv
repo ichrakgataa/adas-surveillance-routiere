@@ -1,0 +1,3 @@
+prédicteur,vrais croisements,alertes,précision,rappel,F1
+vitesse brute,705,637,0.667,0.603,0.633
+Kalman,705,597,0.697,0.59,0.639

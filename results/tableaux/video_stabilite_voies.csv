@@ -1,0 +1,3 @@
+version,images avec 2 voies (%),instabilité gauche (px/image),instabilité droite (px/image)
+voies brutes (image par image),100.0,7.4,21.6
+voies lissées (la nôtre),100.0,2.2,5.9

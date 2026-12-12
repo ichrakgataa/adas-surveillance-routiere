@@ -1,0 +1,11 @@
+condition,modèle,accuracy,précision,rappel,F1,erreurs
+net,HOG + SVM,0.921,0.915,0.907,0.908,238
+net,CNN,0.985,0.984,0.975,0.979,45
+nuit (simulée),HOG + SVM,0.852,0.827,0.83,0.817,445
+nuit (simulée),CNN,0.928,0.932,0.885,0.895,215
+pluie (simulée),HOG + SVM,0.907,0.899,0.888,0.888,279
+pluie (simulée),CNN,0.97,0.96,0.947,0.95,90
+brouillard (simulé),HOG + SVM,0.9,0.883,0.877,0.877,299
+brouillard (simulé),CNN,0.963,0.961,0.944,0.95,111
+flou de bougé,HOG + SVM,0.748,0.75,0.711,0.71,757
+flou de bougé,CNN,0.939,0.925,0.899,0.902,184

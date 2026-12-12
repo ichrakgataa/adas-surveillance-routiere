@@ -1,0 +1,7 @@
+scénario,images,colonnes en dérive,part dérivée,MMD²,p MMD,p prédictions,ALERTE,F1 YOLO,rappel YOLO,écart F1 / référence
+jour (nouvelles images),150,—,0.0,0.007,0.9568,0.0219,non,0.641,0.774,-0.049
+nuit (réelle),150,"brightness, contrast, sharpness, saturation",0.57,0.2889,0.0033,0.0106,OUI,0.599,0.728,-0.091
+pluie (simulée),150,"brightness, contrast, sharpness",0.43,0.0816,0.0033,0.0219,OUI,0.624,0.744,-0.066
+brouillard (simulé),150,"brightness, contrast, sharpness, saturation",0.57,0.0849,0.0033,0.0219,OUI,0.628,0.744,-0.062
+caméra floue (simulée),150,"contrast, sharpness",0.29,0.0288,0.0033,0.0,OUI,0.515,0.383,-0.175
+nouvelle caméra 640×360,150,"sharpness, width, height",0.43,0.0106,0.0365,0.1391,OUI,0.577,0.868,-0.113

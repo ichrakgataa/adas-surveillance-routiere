@@ -1,0 +1,19 @@
+type_camera,horizon_s,methode,erreur_mediane_px,erreur_mediane_hauteurs,n
+caméra embarquée,0.5,Kalman,32.635,0.212,6616
+caméra embarquée,0.5,immobile,42.059,0.296,6616
+caméra embarquée,0.5,vitesse brute,33.871,0.216,6616
+caméra embarquée,1.0,Kalman,68.07,0.455,5928
+caméra embarquée,1.0,immobile,72.271,0.531,5928
+caméra embarquée,1.0,vitesse brute,71.327,0.471,5928
+caméra embarquée,2.0,Kalman,151.702,1.059,4805
+caméra embarquée,2.0,immobile,110.789,0.814,4805
+caméra embarquée,2.0,vitesse brute,159.667,1.109,4805
+caméra fixe,0.5,Kalman,4.244,0.027,13349
+caméra fixe,0.5,immobile,9.22,0.062,13349
+caméra fixe,0.5,vitesse brute,4.5,0.029,13349
+caméra fixe,1.0,Kalman,7.99,0.051,12872
+caméra fixe,1.0,immobile,18.028,0.121,12872
+caméra fixe,1.0,vitesse brute,8.602,0.055,12872
+caméra fixe,2.0,Kalman,17.371,0.112,11971
+caméra fixe,2.0,immobile,31.894,0.224,11971
+caméra fixe,2.0,vitesse brute,18.768,0.121,11971

@@ -1,0 +1,4 @@
+image,luminosité moy. avant,après,contraste (écart-type L) avant,contraste après,entropie avant,entropie après,PSNR brute vs M1 (dB),σ bruit,filtre
+sombre,9.0,19.51,23.41,31.74,3.88,4.47,24.57,0.1,aucun
+moyenne,86.61,105.76,59.04,63.92,7.53,7.79,19.56,0.95,aucun
+claire,135.09,137.52,59.98,66.18,7.65,7.81,22.34,0.72,aucun

@@ -1,0 +1,65 @@
+[
+ {
+  "module": "M3 panneaux",
+  "métrique": "accuracy (test)",
+  "en production (champion)": "HOG + SVM",
+  "valeur champion": 0.923,
+  "candidat (challenger)": "CNN",
+  "valeur candidat": 0.985,
+  "décision": "ACCEPTÉ : commit + enregistrement MLflow + déploiement"
+ },
+ {
+  "module": "M3 panneaux",
+  "métrique": "accuracy, pire condition",
+  "en production (champion)": "HOG + SVM",
+  "valeur champion": 0.748,
+  "candidat (challenger)": "CNN",
+  "valeur candidat": 0.928,
+  "décision": "ACCEPTÉ : commit + enregistrement MLflow + déploiement"
+ },
+ {
+  "module": "M4 piétons",
+  "métrique": "F1 (20 scènes)",
+  "en production (champion)": "fenêtre glissante avant HNM",
+  "valeur champion": 0.139,
+  "candidat (challenger)": "après hard negative mining",
+  "valeur candidat": 0.21,
+  "décision": "ACCEPTÉ : commit + enregistrement MLflow + déploiement"
+ },
+ {
+  "module": "M4 piétons",
+  "métrique": "F1 (test)",
+  "en production (champion)": "fenêtre glissante",
+  "valeur champion": 0.137,
+  "candidat (challenger)": "YOLO11n retenu",
+  "valeur candidat": 0.654,
+  "décision": "ACCEPTÉ : commit + enregistrement MLflow + déploiement"
+ },
+ {
+  "module": "M4 piétons",
+  "métrique": "rappel des piétons éloignés",
+  "en production (champion)": "fenêtre glissante",
+  "valeur champion": 0.001,
+  "candidat (challenger)": "YOLO11n retenu",
+  "valeur candidat": 0.704,
+  "décision": "ACCEPTÉ : commit + enregistrement MLflow + déploiement"
+ },
+ {
+  "module": "M4 piétons",
+  "métrique": "rappel des piétons proches (≥ 100 px)",
+  "en production (champion)": "fenêtre glissante",
+  "valeur champion": 0.451,
+  "candidat (challenger)": "YOLO11n retenu",
+  "valeur candidat": 0.905,
+  "décision": "ACCEPTÉ : commit + enregistrement MLflow + déploiement"
+ },
+ {
+  "module": "Apprentissage actif",
+  "métrique": "accuracy (test dégradé)",
+  "en production (champion)": "modèle de départ",
+  "valeur champion": 0.726,
+  "candidat (challenger)": "réentraîné (incertitude)",
+  "valeur candidat": 0.842,
+  "décision": "ACCEPTÉ : commit + enregistrement MLflow + déploiement"
+ }
+]

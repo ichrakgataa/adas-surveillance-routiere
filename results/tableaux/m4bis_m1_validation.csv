@@ -1,0 +1,5 @@
+éclairage,images,prétraitement,précision,rappel,F1
+jour,60,sans M1,0.531,0.784,0.633
+jour,60,avec M1,0.509,0.78,0.616
+nuit,60,sans M1,0.599,0.777,0.676
+nuit,60,avec M1,0.529,0.737,0.616

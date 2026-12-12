@@ -1,0 +1,6 @@
+condition,détecteur,images,personnes,VP,FP,FN,précision,rappel,F1,rappel éloigné,rappel intermédiaire,rappel proche,ms / image,F1 IC95 bas,F1 IC95 haut,rappel IC95 bas,rappel IC95 haut
+"jour, temps clair (témoin)",YOLO11n retenu,150,554,468,336,86,0.582,0.845,0.689,0.745,0.916,0.918,25.5,0.654,0.72,0.811,0.879
+"nuit, temps clair",YOLO11n retenu,150,482,364,280,118,0.565,0.755,0.646,0.617,0.834,0.887,25.3,0.609,0.681,0.716,0.794
+"pluie, jour",YOLO11n retenu,146,515,414,318,101,0.566,0.804,0.664,0.698,0.854,0.907,25.5,0.629,0.697,0.761,0.839
+"pluie, nuit",YOLO11n retenu,72,216,155,124,61,0.556,0.718,0.627,0.605,0.726,0.882,25.3,0.578,0.679,0.655,0.782
+"neige, jour",YOLO11n retenu,150,521,421,330,100,0.561,0.808,0.662,0.697,0.862,0.937,25.3,0.63,0.69,0.77,0.842

@@ -1,0 +1,4 @@
+méthode,images test,usagers,trouvés,fausses alarmes,précision,rappel,F1
+"fusion LiDAR + MobileNetV2, seuil 0.90 (version 9, fixé à la main)",50,120,22,7,0.759,0.183,0.295
+"fusion LiDAR + MobileNetV2, seuil 0.40 (choisi par coût)",50,120,49,69,0.415,0.408,0.412
+"YOLO11n + distance LiDAR, seuil 0.25 (choisi par coût)",50,120,101,97,0.51,0.842,0.635

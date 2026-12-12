@@ -1,0 +1,5 @@
+scène,voies,position voie,panneaux,types de panneaux,piétons,cyclistes,alertes,t M1 (ms),t M2 (ms),t M3 (ms),t M4 (ms),t fusion (ms),t total (ms)
+1. jour — c308561a-7b825f0b.jpg,2,0.02,4,"Route prioritaire, Sens interdit",1,0,RAS,27.6,24.8,93.2,931.8,4.9,1082.2
+2. jour — b2edfbf5-e0fc7810.jpg,2,-0.23,6,"Route prioritaire, Sens interdit",2,1,1 usager(s) dans la voie,29.3,23.3,225.3,943.1,4.5,1225.6
+3. jour — bb160b7f-0553000b.jpg,2,-0.35,0,-,0,0,écart de voie (à gauche),29.0,17.2,242.0,947.7,5.8,1241.7
+4. nuit — bd626633-ad3626a7.jpg,2,0.0,7,"Route prioritaire, Sens interdit",3,0,1 usager(s) dans la voie,33.0,16.2,238.0,955.9,3.5,1246.6

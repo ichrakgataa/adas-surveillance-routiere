@@ -1,0 +1,49 @@
+état prédit,vignette,jugement
+freinage,1,illisible
+freinage,2,illisible
+freinage,3,ok
+freinage,4,illisible
+freinage,5,ok
+freinage,6,ok
+freinage,7,faux
+freinage,8,faux
+freinage,9,ok
+freinage,10,ok
+freinage,11,ok
+freinage,12,illisible
+freinage probable,1,faux
+freinage probable,2,illisible
+freinage probable,3,faux
+freinage probable,4,illisible
+freinage probable,5,faux
+freinage probable,6,illisible
+freinage probable,7,illisible
+freinage probable,8,illisible
+freinage probable,9,faux
+freinage probable,10,ok
+freinage probable,11,illisible
+freinage probable,12,faux
+feux allumes,1,illisible
+feux allumes,2,ok
+feux allumes,3,ok
+feux allumes,4,illisible
+feux allumes,5,ok
+feux allumes,6,ok
+feux allumes,7,ok
+feux allumes,8,faux
+feux allumes,9,ok
+feux allumes,10,ok
+feux allumes,11,ok
+feux allumes,12,ok
+pas de feux,1,faux
+pas de feux,2,ok
+pas de feux,3,ok
+pas de feux,4,faux
+pas de feux,5,ok
+pas de feux,6,faux
+pas de feux,7,ok
+pas de feux,8,faux
+pas de feux,9,ok
+pas de feux,10,ok
+pas de feux,11,illisible
+pas de feux,12,ok

@@ -1,0 +1,6 @@
+Condition,Acc. HOG+SVM,Acc. CNN
+Original,0.9226,0.9854
+Flou 5×5,0.9209,0.9841
+Flou 9×9,0.9041,0.9621
+Bruit σ=20,0.8656,0.9801
+Bruit σ=40,0.6344,0.9341

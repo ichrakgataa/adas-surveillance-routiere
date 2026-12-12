@@ -1,0 +1,4 @@
+version,limite correcte (% du temps),changements de limite,changements erronés,alerte dépassement : précision,rappel
+naïve (chaque image),92.4,46,7,0.918,0.996
+"seuil de confiance 0,90",96.8,39,2,0.923,0.994
+"seuil 0,90 + vote 2/5 (la nôtre)",97.9,37,0,0.987,0.973

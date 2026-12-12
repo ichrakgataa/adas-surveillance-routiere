@@ -1,0 +1,10 @@
+horizon_s,methode,erreur_mediane_px,erreur_mediane_hauteurs,n
+0.5,Kalman + compensation (CMC),12.823,0.09,6616
+0.5,Kalman sans compensation,35.564,0.236,6616
+0.5,immobile,16.268,0.123,6616
+1.0,Kalman + compensation (CMC),22.26,0.16,5928
+1.0,Kalman sans compensation,69.327,0.466,5928
+1.0,immobile,28.305,0.21,5928
+2.0,Kalman + compensation (CMC),46.339,0.335,4805
+2.0,Kalman sans compensation,136.15,0.921,4805
+2.0,immobile,49.497,0.36,4805
