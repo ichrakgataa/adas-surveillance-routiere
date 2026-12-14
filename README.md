@@ -60,6 +60,10 @@ Le dossier [`tests/banc_3d/`](tests/banc_3d/) contient une ville construite dans
 
 Détails, correction et notebook de mesure : [`ameliorations/LISEZMOI.md`](ameliorations/LISEZMOI.md). La démo Colab utilise la version corrigée de M3 (`signs_v2=True`) et le CNN des feux (`models/feux_cnn.keras`).
 
+## Démo finale
+
+Les vidéos de démo finale montrent le système complet, avec toutes ses extensions et les améliorations (panneaux M3 v2, feux par CNN). Comparé à la version précédente sur les mêmes images de la ville simulée, où la position exacte de chaque objet est connue : panneaux lus **0 % → 43 %** (93,3 % des panneaux de 25 px et plus), faux panneaux **23 → 4**, limitation de vitesse enfin lue ; piétons et alertes identiques. Sur les feux de synthèse, les règles de couleur restent meilleures (88,4 % contre 83,9 %) ; sur de vrais feux, le CNN gagne (79,6 % contre 67,9 %). Vidéos dans [`videos/`](videos/), mesures dans [`tests/avant_apres/`](tests/avant_apres/), résumé dans [`docs/demo_finale_avant_apres.pdf`](docs/demo_finale_avant_apres.pdf).
+
 ## Démonstration en une commande
 
 ```bash
