@@ -27,4 +27,4 @@ Les journaux complets des deux vidéos réelles montrées en soutenance (une lig
 | Dossier | Vidéo | Matériel | Résumé |
 |---|---|---|---|
 | `dashcam_jour/` | Caméra embarquée, jour, 60 s | Colab, GPU T4 | YOLO 17,9 ms ; total 132 ms (7,6 images/s, sans panneaux) ; 216 piétons ou cyclistes suivis |
-| `gta_nuit/` | GTA 6, nuit, 92 s | Processeur | YOLO 212 ms ; 118 piétons ou cyclistes suivis ; alerte sur 6 % des images |
+| `gta_nuit/` | Jeu GTA 5, nuit, 92 s | Processeur | YOLO 212 ms ; 118 piétons ou cyclistes suivis ; alerte sur 6 % des images |

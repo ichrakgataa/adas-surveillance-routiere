@@ -18,7 +18,7 @@ Version 12 du notebook = version Kaggle n° 15 (les versions Kaggle 13 et 14 ont
 
 | Extension | Résultat |
 |---|---|
-| Feux tricolores (2 383 feux, étiquettes officielles BDD100K) | 67,9 % justes, F1 macro 0,593 (48 feux vérifiés à la main donnaient 84 %, trop optimiste) |
+| Feux tricolores (2 383 feux, étiquettes officielles BDD100K) | 67,9 % justes, F1 macro 0,593 (48 feux vérifiés à la main donnaient 84 %, trop optimiste) ; **79,6 %** avec le CNN ajouté après la soutenance |
 | Freinage du véhicule devant (48 véhicules vérifiés à la main) | 66 % justes sur les cas lisibles |
 | Suivi SORT + compensation du mouvement de la caméra (MOT17) | Erreur de position prédite à 1 s : 0,17 [0,16–0,19] hauteur de piéton, contre 0,23 [0,20–0,27] pour « piéton immobile » ; à 2 s, pas de différence nette |
 | ISA, mémoire de la limitation de vitesse | Changements de limite erronés : 7 → 0 ; limite juste 97,9 % du temps |
@@ -34,35 +34,54 @@ Robustesse sur le test principal (150 images par condition) : jour 0,641 [0,61�
 
 Tous les tableaux produits par le notebook (version 12) sont dans [`results/tableaux/`](results/tableaux/), les figures dans [`results/figures/`](results/figures/), le rapport et la présentation de soutenance dans [`docs/`](docs/).
 
+## Améliorations après la soutenance
+
+Après la soutenance, nous avons corrigé deux faiblesses du système et testé une troisième piste. Chaque changement est mesuré sur des données qui n'ont servi ni à l'apprendre ni à le régler ; un changement qui ne fait pas mieux n'est pas gardé.
+
+**Ce qui a changé**
+
+1. **Localisation des panneaux (M3 v2).** Le banc 3D a montré que M3 ne trouvait aucun panneau : l'ouverture morphologique 5 × 5 effaçait l'anneau rouge des petits panneaux. Trois corrections : l'ouverture est retirée ; un candidat dont le centre est dans une boîte YOLO (personne, véhicule, feu, confiance ≥ 0,3) est rejeté, ce qui supprime les « panneaux » vus sur les vêtements et les feux arrière ; le CNN est appelé directement au lieu de `predict()`, dont le coût fixe par appel dominait. Le classifieur des panneaux (98,5 % sur GTSRB) ne change pas.
+2. **Lecture des feux par un CNN appris.** Les règles de couleur HSV confondaient « vert » et « éteint », et un boîtier jaune avec un feu orange. Elles sont remplacées par un petit CNN (image du feu 24 × 48, 4 classes : rouge, orange, vert, éteint), appris sur une moitié des feux étiquetés de BDD100K et mesuré sur l'autre moitié.
+3. **Piétons lointains (testé, non retenu).** Image entière à 1 600 ou 1 920 px, passes zoomées, tuiles : seuil choisi sur 300 images, mesure sur 500 autres images de BDD100K.
+
+**Métriques avant → après**
+
+| Mesure | Données | Avant | Après |
+|---|---|---|---|
+| Panneaux lus correctement | Ville simulée, 86 panneaux | 0 % | **43 %** |
+| Panneaux ≥ 25 px · 15–25 px | Ville simulée | 0 % · 0 % | **93,3 % · 30,8 %** |
+| Faux panneaux | Ville simulée, 201 images | 23 | **3** (4 dans le système complet) |
+| Limitation de vitesse (ISA) | Ville simulée | jamais lue | **50 dès 1,6 s, puis 30 à 23,2 s** |
+| Temps de classement des panneaux | Processeur | 63 ms | **22 ms** |
+| Feux justes | BDD100K, 2 383 vrais feux jamais vus | 67,9 % [65,1 ; 70,2] | **79,6 % [77,7 ; 81,5]** |
+| Feux, F1 macro | BDD100K, mêmes feux | 0,593 | **0,666** |
+| Feux, rappel vert · éteint | BDD100K, mêmes feux | 70,0 % · 65,4 % | **86,1 % · 84,1 %** |
+
+L'écart sur les feux est de +11,9 points [+9,2 ; +14,3] : l'intervalle ne contient pas 0, le gain est prouvé.
+
+**Ce qui n'a pas progressé**
+
+- Le CNN lit moins bien l'orange (71,2 % → 53,8 %) et un peu moins bien le rouge (67,6 % → 63,3 %).
+- Sur les feux de synthèse de la ville simulée, les règles HSV restent meilleures (88,4 % contre 83,9 %). Le CNN est gardé parce que la décision se prend sur de vrais feux.
+- Piétons lointains : à 1 920 px, YOLO trouve +4,8 points de piétons lointains [+2,1 ; +7,5], mais le F1 baisse de 2,4 points et le temps est multiplié par 2,4 ; les autres variantes ne font pas mieux. La configuration de base (1 280 px) garde le coût d'erreur le plus bas : elle est conservée.
+- Piétons et alertes sont identiques avant et après (même YOLO) ; le système complet passe de 297 à 309 ms par image sur processeur.
+- Les panneaux ne sont mesurés que sur la ville simulée, aux panneaux européens. Sur les vidéos nord-américaines, la lecture des panneaux est désactivée dans les démos (le CNN est appris sur GTSRB).
+
+Les vidéos de [`videos/`](videos/) montrent le système complet avec ces améliorations. Mesures image par image dans [`tests/avant_apres/`](tests/avant_apres/), détails et notebook de mesure dans [`ameliorations/`](ameliorations/), résumé d'une page dans [`docs/demo_finale_avant_apres.pdf`](docs/demo_finale_avant_apres.pdf). La démo Colab utilise ces deux améliorations (`signs_v2=True`, `models/feux_cnn.keras`).
+
 ## Le système en exécution
 
 | Démonstration | Ce qu'elle fait | Dossier |
 |---|---|---|
 | **Google Colab (GPU T4)** | Le système complet sur une vidéo MP4 (fichier, Drive ou lien) : voies, usagers suivis, position prévue à 1 s, feux, feux stop, alertes, temps de chaque module. Rien n'est réentraîné : les fonctions sont lues dans `projet_cv401.ipynb`. Sortie : vidéo annotée, journal CSV, résumé | [`demo_colab/`](demo_colab/) |
 | **ONNX sur processeur** | YOLO11n exporté en ONNX (10 Mo, NMS incluse), sans PyTorch, environ 9 images/s à 640 px ; affiche la vérité terrain et le rappel en direct sur la vidéo de la ville simulée | [`demo_onnx/`](demo_onnx/) |
-| **Vidéos** | Le système complet avec les améliorations : ville simulée (mesurée), vraie caméra de jour et GTA 6 de nuit | [`videos/`](videos/) |
+| **Vidéos** | Le système complet avec les améliorations : ville simulée (mesurée), vraie caméra de jour et jeu GTA de nuit | [`videos/`](videos/) |
 
 Les vidéos sans vérité terrain sont qualitatives. L'« AEB virtuel » des démonstrations est une règle d'affichage (usager proche dans le couloir pendant 0,2 s), pas un freinage évalué : il ne connaît ni la vitesse ni la distance.
 
 ## Tests hors du notebook : une ville simulée avec vérité terrain
 
 Le dossier [`tests/banc_3d/`](tests/banc_3d/) contient une ville construite dans Gazebo Harmonic, où le simulateur donne la boîte exacte de chaque objet. Piétons : rappel 0,962 de jour, aucune fausse alerte sur 201 images ; freinage en boucle fermée : arrêt à environ 13,5 m. Surtout, le banc a révélé que M3 ne localisait **aucun** des 86 panneaux : l'ouverture morphologique 5 × 5 efface l'anneau rouge des petits panneaux. Détails : [`tests/LISEZMOI.md`](tests/LISEZMOI.md).
-
-## Après la soutenance : améliorations mesurées
-
-| Faiblesse | Changement | Résultat | Statut |
-|---|---|---|---|
-| M3 ne localise pas les petits panneaux | Sans l'ouverture 5 × 5 | Panneaux ≥ 25 px : 0 % → **93,3 %** (banc 3D) | Gardé |
-| M3 voit des panneaux sur des piétons, véhicules, feux | Rejet des candidats situés dans une boîte YOLO | Faux panneaux : 34 → **3** (banc 3D) | Gardé |
-| M3 lent | Appel direct du CNN au lieu de `predict()` | Classement : 63 → **22 ms** (CPU) | Gardé |
-| Piétons lointains | Image entière à 1 600 ou 1 920 px ; passes zoomées ; tuiles | BDD100K (500 images jamais vues) : 1 920 px trouve **+4,8 points** de lointains [+2,1 ; +7,5], mais le F1 baisse de 2,4 points et le temps double ; les autres variantes ne font pas mieux | Non retenu : la configuration de base garde le coût le plus bas |
-| Feux | Petit CNN appris (moitié A des feux) | BDD100K, 2 383 feux : **67,9 % → 79,6 %**, écart +11,9 points [+9,2 ; +14,3] | Gardé (démo Colab) |
-
-Détails, correction et notebook de mesure : [`ameliorations/LISEZMOI.md`](ameliorations/LISEZMOI.md). La démo Colab utilise la version corrigée de M3 (`signs_v2=True`) et le CNN des feux (`models/feux_cnn.keras`).
-
-## Démo finale
-
-Les vidéos de démo finale montrent le système complet, avec toutes ses extensions et les améliorations (panneaux M3 v2, feux par CNN). Comparé à la version précédente sur les mêmes images de la ville simulée, où la position exacte de chaque objet est connue : panneaux lus **0 % → 43 %** (93,3 % des panneaux de 25 px et plus), faux panneaux **23 → 4**, limitation de vitesse enfin lue ; piétons et alertes identiques. Sur les feux de synthèse, les règles de couleur restent meilleures (88,4 % contre 83,9 %) ; sur de vrais feux, le CNN gagne (79,6 % contre 67,9 %). Vidéos dans [`videos/`](videos/), mesures dans [`tests/avant_apres/`](tests/avant_apres/), résumé dans [`docs/demo_finale_avant_apres.pdf`](docs/demo_finale_avant_apres.pdf).
 
 ## Démonstration en une commande
 
