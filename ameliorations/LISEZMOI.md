@@ -36,6 +36,8 @@ L'écart, +11,9 points [+9,2 ; +14,3], est prouvé. Limite : le CNN lit moins bi
 
 Lecture : agrandir l'image à 1 920 px fait trouver nettement plus de piétons lointains, mais ajoute des fausses alertes, si bien que le F1 baisse ; le temps est multiplié par environ 2,4. Selon notre règle (coût 5 × manqués + fausses alertes, sur les images de choix), la base reste la meilleure (coût 1 661, contre 1 673 à 1 746 pour les autres variantes) : elle est donc gardée. 1 920 px reste une option si l'on privilégie les piétons lointains.
 
+À 1 600 px, le gain sur les piétons lointains (+2,2 points [−0,1 ; +4,6]) n'est pas prouvé : l'intervalle contient 0. Le zoom sur l'horizon ne change rien (+0,3 point [−1,9 ; +2,4]).
+
 Ces chiffres ne se comparent qu'entre eux : les images (split officiel *val*) et le seuil (0,15, choisi ici) diffèrent du test principal du projet (F1 0,654). Les temps ont été mesurés sur le processeur de Colab, pas sur GPU.
 
 ## Une correction
