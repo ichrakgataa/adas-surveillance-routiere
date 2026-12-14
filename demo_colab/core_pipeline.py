@@ -64,8 +64,9 @@ class VirtualAEB:
 
 
 class ADASVideo:
-    def __init__(self, N, yolo, cfg, svm=None, sign_classes=None, cnn=None):
+    def __init__(self, N, yolo, cfg, svm=None, sign_classes=None, cnn=None, tl_cnn=None):
         self.N, self.yolo, self.cfg, self.svm, self.sign_classes, self.cnn = N, yolo, cfg, svm, sign_classes, cnn
+        self.tl_cnn = tl_cnn      # traffic-light CNN (after the defence): 79.6 % vs 67.9 % for the HSV rules, BDD100K half B
         if svm is not None:
             self.hog = cv2.HOGDescriptor((64, 64), (16, 16), (8, 8), (8, 8), 9)   # same parameters as the notebook (cell 21)
 
@@ -105,6 +106,20 @@ class ADASVideo:
                 m = int(0.1 * max(w, h))
                 boxes.append((max(0, x - m), max(0, y - m), min(W, x + w + m) - max(0, x - m), min(H, y + h + m) - max(0, y - m)))
         return boxes
+
+    # ---- traffic lights with the learned CNN (ameliorations/ADAS_ameliorations_kaggle.ipynb): same input as in training
+    TL_CLASSES = ["rouge", "orange", "vert", "eteint"]
+
+    def classify_tl_cnn(self, crops):
+        X = []
+        for c in crops:
+            if c is None or c.size == 0:
+                X.append(np.zeros((48, 24, 3), np.float32)); continue
+            if c.shape[1] > c.shape[0]:
+                c = cv2.rotate(c, cv2.ROTATE_90_CLOCKWISE)
+            X.append(cv2.resize(c, (24, 48), interpolation=cv2.INTER_AREA)[..., ::-1].astype(np.float32) / 255.0)
+        P = np.asarray(self.tl_cnn(np.stack(X), training=False))
+        return [self.TL_CLASSES[i] for i in P.argmax(1)]
 
     def read_signs(self, clean, dets):
         boxes = self.sign_boxes_v2(clean, dets) if self.cfg.get("signs_v2", True) else self.N.sign_candidates(clean)
@@ -186,13 +201,16 @@ class ADASVideo:
                 feet = (u["box"][0] + u["box"][2] / 2, u["box"][1] + u["box"][3])
                 u["risk"] = "DANS LE COULOIR" if N.inside(poly, feet) else "OK"
         t["Suivi"] = (time.perf_counter() - t0) * 1e3
-        # Traffic lights (YOLO box + classifier v2) and brake lights of vehicles ahead (Extension 2)
+        # Traffic lights (YOLO box + learned CNN if loaded, else the HSV classifier v2) and brake lights of vehicles ahead (Extension 2)
         t0 = time.perf_counter()
         L = float(cv2.cvtColor(frame, cv2.COLOR_BGR2LAB)[..., 0].mean())
-        lights = []
-        for d in dets:
-            if d["name"] == "traffic light":
-                x, y, w, h = d["box"]; lights.append({**d, "state": N.classify_tl_v2(frame[y:y + h, x:x + w])[0]})
+        lights = [d for d in dets if d["name"] == "traffic light"]
+        crops = [frame[d["box"][1]:d["box"][1] + d["box"][3], d["box"][0]:d["box"][0] + d["box"][2]] for d in lights]
+        if lights and self.tl_cnn is not None and cfg.get("tl_cnn", True):
+            states = self.classify_tl_cnn(crops)
+        else:
+            states = [N.classify_tl_v2(c)[0] for c in crops]
+        lights = [{**d, "state": s} for d, s in zip(lights, states)]
         vehicles = sorted((d for d in dets if d["name"] in VEHICLES), key=lambda d: -d["box"][3])
         for i, d in enumerate(vehicles):
             x, y, w, h = d["box"]

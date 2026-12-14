@@ -55,10 +55,10 @@ Le dossier [`tests/banc_3d/`](tests/banc_3d/) contient une ville construite dans
 | M3 ne localise pas les petits panneaux | Sans l'ouverture 5 × 5 | Panneaux ≥ 25 px : 0 % → **93,3 %** (banc 3D) | Gardé |
 | M3 voit des panneaux sur des piétons, véhicules, feux | Rejet des candidats situés dans une boîte YOLO | Faux panneaux : 34 → **3** (banc 3D) | Gardé |
 | M3 lent | Appel direct du CNN au lieu de `predict()` | Classement : 63 → **22 ms** (CPU) | Gardé |
-| Piétons lointains | Image entière à 1 600 ou 1 920 px ; passes zoomées sur l'horizon ou en tuiles | Passes zoomées : **négatif** sur le banc 3D (précision 0,626 → 0,436, rappel sans gain) | À mesurer sur BDD100K (notebook Kaggle prêt) |
-| Feux (67,9 %) | Petit CNN appris | — | Notebook Kaggle prêt |
+| Piétons lointains | Image entière à 1 600 ou 1 920 px ; passes zoomées ; tuiles | BDD100K (500 images jamais vues) : 1 920 px trouve **+4,8 points** de lointains [+2,1 ; +7,5], mais le F1 baisse de 2,4 points et le temps double ; les autres variantes ne font pas mieux | Non retenu : la configuration de base garde le coût le plus bas |
+| Feux | Petit CNN appris (moitié A des feux) | BDD100K, 2 383 feux : **67,9 % → 79,6 %**, écart +11,9 points [+9,2 ; +14,3] | Gardé (démo Colab) |
 
-Détails, correction et notebook Kaggle de mesure : [`ameliorations/LISEZMOI.md`](ameliorations/LISEZMOI.md). La démo Colab utilise la version corrigée de M3 (`signs_v2=True`).
+Détails, correction et notebook de mesure : [`ameliorations/LISEZMOI.md`](ameliorations/LISEZMOI.md). La démo Colab utilise la version corrigée de M3 (`signs_v2=True`) et le CNN des feux (`models/feux_cnn.keras`).
 
 ## Démonstration en une commande
 
@@ -104,7 +104,7 @@ projet_cv401.ipynb        notebook complet (M1–M5, 5 extensions, MLOps)
 complement_meteo_feux.ipynb  refaire seulement la météo réelle et les feux (15 min, sans réentraîner)
 demo.py                   démo temps réel (YOLO11n)
 requirements.txt
-models/                   YOLO11n réentraîné, HOG + SVM, classes GTSRB, réglages de la démo
+models/                   YOLO11n réentraîné, HOG + SVM, classes GTSRB, CNN des feux, réglages de la démo
 results/tableaux/         tous les CSV produits par le notebook (version 12)
 results/figures/          figures principales
 results/evaluation_manuelle/  vérification à la main des feux et du freinage
@@ -125,7 +125,7 @@ docs/                     rapport et présentation de soutenance (PDF)
 - À 2 s, aucune méthode de prédiction ne bat nettement l'hypothèse « piéton immobile ».
 - La nuit coûte environ 4 points dans les deux mesures (test principal : 0,641 contre 0,599 ; conditions réelles : 0,689 contre 0,646), mais l'intervalle de l'écart contient 0 : ce n'est pas prouvé. Seule la pluie de nuit est nettement plus difficile que le jour clair.
 - Le seuil bas (0,10) trouve plus de piétons mais donne une précision de 0,55 : environ une détection sur deux est une fausse alerte.
-- Les feux : 67,9 % justes seulement ; « vert » est souvent lu « éteint » et « éteint » lu « orange ». Les règles de couleur HSV ne suffisent pas : un classifieur appris est prêt à être mesuré (`ameliorations/`).
+- Les feux : 67,9 % justes seulement ; « vert » est souvent lu « éteint » et « éteint » lu « orange ». Les règles de couleur HSV ne suffisent pas : un petit CNN appris fait 79,6 % (`ameliorations/`), mais il lit moins bien l'orange (53,8 %).
 - La localisation des panneaux du notebook rate les petits panneaux et prend des vêtements ou des feux arrière pour des panneaux ; corrigée dans `ameliorations/` et la démo Colab, mesurée seulement sur le banc 3D.
 - Le système complet n'est pas en temps réel : 182 ms par image sur T4 dans le notebook (132 ms sans les panneaux sur Colab).
 - Rien n'a été validé sur un vrai véhicule.

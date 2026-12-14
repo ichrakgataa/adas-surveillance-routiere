@@ -1,0 +1,4 @@
+méthode,feux (moitié B),accuracy,accuracy IC95,F1 macro,rappel rouge,rappel orange,rappel vert,rappel eteint,ms / feu
+v2 : règles HSV (projet),2383.0,0.679,[0.651 ; 0.702],0.593,0.676,0.712,0.7,0.654,
+CNN appris (moitié A),2383.0,0.796,[0.777 ; 0.815],0.666,0.633,0.538,0.861,0.841,0.57
+écart CNN − v2 (accuracy),,0.119,[+0.092 ; +0.143],,,,,,
