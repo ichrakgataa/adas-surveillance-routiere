@@ -18,7 +18,7 @@ Les trois vidéos montrent le système complet, avec toutes ses extensions et le
 
 Les deux extraits de 45 s viennent de vidéos publiques, utilisées ici à titre de démonstration académique :
 
-- caméra de jour : vidéo YouTube « Defensive Driving: Pedestrians – Part 1 » (titre visible dans l'enregistrement) ; lien noté pendant le projet : https://www.youtube.com/watch?v=W2okIcylWWs (chaîne « Ultimate Driving Education »)
-- GTA de nuit : vidéo YouTube « GTA 5 Relaxing Driving Tour | Realistic Drive w/ Steering Wheel » (titre visible dans l'enregistrement, extrait pris vers 1:17 de la vidéo)
+- caméra de jour : « Defensive Driving: Pedestrians – Part 1 », chaîne YouTube « Conduite Facile », https://www.youtube.com/watch?v=or6G1gDKjrc
+- GTA de nuit (jeu GTA 5) : « GTA 5 Relaxing Driving Tour | Realistic Drive w/ Steering Wheel | Natural Vision Evolved 2022 », chaîne YouTube « DayDream Gaming », https://www.youtube.com/watch?v=gvusDEF3eh4
 
 La ville simulée est la nôtre (monde Gazebo dans `tests/banc_3d/monde/`).
