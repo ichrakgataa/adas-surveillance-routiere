@@ -1,7 +1,8 @@
 """Improved system only (M3 v2 + traffic-light CNN), on the bench frames or on a video; writes one annotated video."""
-import sys, glob, re, cv2, numpy as np, time, importlib.util
+import os, sys, glob, re, cv2, numpy as np, time, importlib.util
 spec = importlib.util.spec_from_file_location("s", "/home/claude/final_demo/setup_pipes.py"); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 pipe = m.pipes["APRES"]
+if os.environ.get("NOSIGNS"): pipe.cfg["signs"] = False; pipe.cfg["signs_note"] = "Panneaux (M3) : off, GTSRB = panneaux europeens"   # real videos: North American signs, the GTSRB CNN does not apply
 mode, out = sys.argv[1], sys.argv[2]
 def frames():
     if mode == "banc":

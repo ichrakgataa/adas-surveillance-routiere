@@ -269,6 +269,8 @@ class ADASVideo:
             line(f"Voies (M2) : {sum(v is not None for v in R['lanes'].values())}/2" + (f"  ecart {100*R['offset']:+.0f} %" if R["offset"] is not None else ""))
         if cfg["signs"]:
             line(f"Panneaux (M3, GTSRB) : {len(R['signs'])}" + (f"  ISA {R['limit']}" if R["limit"] else ""), (0, 215, 255))
+        elif cfg.get("signs_note"):
+            line(cfg["signs_note"], (150, 150, 150), 0.45)
         sig = R["m1"].get("sigma"); line(f"M1 bruit : {R['m1'].get('bruit')}" + (f" (sigma {sig:.1f})" if sig else ""))
         y[0] += 6; line("Temps (ms)", (255, 200, 120), 0.55, 1, 24)
         for k, v in R["t"].items():

@@ -40,7 +40,7 @@ Tous les tableaux produits par le notebook (version 12) sont dans [`results/tabl
 |---|---|---|
 | **Google Colab (GPU T4)** | Le système complet sur une vidéo MP4 (fichier, Drive ou lien) : voies, usagers suivis, position prévue à 1 s, feux, feux stop, alertes, temps de chaque module. Rien n'est réentraîné : les fonctions sont lues dans `projet_cv401.ipynb`. Sortie : vidéo annotée, journal CSV, résumé | [`demo_colab/`](demo_colab/) |
 | **ONNX sur processeur** | YOLO11n exporté en ONNX (10 Mo, NMS incluse), sans PyTorch, environ 9 images/s à 640 px ; affiche la vérité terrain et le rappel en direct sur la vidéo de la ville simulée | [`demo_onnx/`](demo_onnx/) |
-| **Vidéos** | Ville simulée avec vérité terrain, pipeline complet, extraits d'une vraie caméra embarquée et de GTA 6 de nuit | [`videos/`](videos/) |
+| **Vidéos** | Le système complet avec les améliorations : ville simulée (mesurée), vraie caméra de jour et GTA 6 de nuit | [`videos/`](videos/) |
 
 Les vidéos sans vérité terrain sont qualitatives. L'« AEB virtuel » des démonstrations est une règle d'affichage (usager proche dans le couloir pendant 0,2 s), pas un freinage évalué : il ne connaît ni la vitesse ni la distance.
 
@@ -116,7 +116,7 @@ results/yolo_entrainement/    courbes d'entraînement de YOLO11n, listes des ima
 mlops/                    détection de dérive (Evidently), journal MLflow, décision de réentraînement
 demo_colab/               le système complet sur une vidéo, dans Google Colab
 demo_onnx/                démo ONNX sur processeur, avec vérité terrain
-videos/                   vidéos de démonstration (et sources des extraits)
+videos/                   les trois vidéos de démo finale (et les sources des extraits)
 tests/banc_3d/            ville simulée Gazebo : monde, scripts, résultats
 tests/videos_reelles/     journaux des démonstrations sur vidéos réelles
 ameliorations/            améliorations après la soutenance, leurs mesures, notebook Kaggle
