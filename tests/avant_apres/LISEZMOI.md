@@ -4,7 +4,7 @@ Le système complet (YOLO11n, voies, suivi et prédiction à 1 s, feux, feux sto
 
 ## Ville simulée (201 images, vérité terrain du simulateur)
 
-| Mesure | Avant (soutenance) | Après (améliorations) |
+| Mesure | Avant (version initiale) | Après (améliorations) |
 |---|---|---|
 | Panneaux lus correctement (86 vus) | 0 % | 43 % (93,3 % des panneaux ≥ 25 px) |
 | Faux panneaux | 23 | 4 |

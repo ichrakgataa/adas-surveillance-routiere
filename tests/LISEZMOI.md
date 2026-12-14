@@ -22,7 +22,7 @@ Sur une vraie route, on ne connaît pas la position exacte de chaque objet et on
 
 ## `videos_reelles/` · journaux des démonstrations
 
-Les journaux complets des deux vidéos réelles montrées en soutenance (une ligne par objet et par image, et un résumé). Pas de vérité terrain : aucun F1 n'y est calculé.
+Les journaux complets des deux vidéos réelles de démonstration (une ligne par objet et par image, et un résumé). Pas de vérité terrain : aucun F1 n'y est calculé.
 
 | Dossier | Vidéo | Matériel | Résumé |
 |---|---|---|---|

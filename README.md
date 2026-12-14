@@ -18,7 +18,7 @@ Version 12 du notebook = version Kaggle n° 15 (les versions Kaggle 13 et 14 ont
 
 | Extension | Résultat |
 |---|---|
-| Feux tricolores (2 383 feux, étiquettes officielles BDD100K) | 67,9 % justes, F1 macro 0,593 (48 feux vérifiés à la main donnaient 84 %, trop optimiste) ; **79,6 %** avec le CNN ajouté après la soutenance |
+| Feux tricolores (2 383 feux, étiquettes officielles BDD100K) | 67,9 % justes, F1 macro 0,593 (48 feux vérifiés à la main donnaient 84 %, trop optimiste) ; **79,6 %** avec le CNN appris (voir Améliorations) |
 | Freinage du véhicule devant (48 véhicules vérifiés à la main) | 66 % justes sur les cas lisibles |
 | Suivi SORT + compensation du mouvement de la caméra (MOT17) | Erreur de position prédite à 1 s : 0,17 [0,16–0,19] hauteur de piéton, contre 0,23 [0,20–0,27] pour « piéton immobile » ; à 2 s, pas de différence nette |
 | ISA, mémoire de la limitation de vitesse | Changements de limite erronés : 7 → 0 ; limite juste 97,9 % du temps |
@@ -32,11 +32,11 @@ Version 12 du notebook = version Kaggle n° 15 (les versions Kaggle 13 et 14 ont
 
 Robustesse sur le test principal (150 images par condition) : jour 0,641 [0,61–0,67] · nuit 0,599 [0,56–0,64] · circulation dense 0,696 [0,68–0,72] · pluie simulée 0,638 [0,61–0,67] · brouillard simulé 0,628 [0,59–0,66].
 
-Tous les tableaux produits par le notebook (version 12) sont dans [`results/tableaux/`](results/tableaux/), les figures dans [`results/figures/`](results/figures/), le rapport et la présentation de soutenance dans [`docs/`](docs/).
+Tous les tableaux produits par le notebook (version 12) sont dans [`results/tableaux/`](results/tableaux/), les figures dans [`results/figures/`](results/figures/), le rapport et la présentation dans [`docs/`](docs/).
 
-## Améliorations après la soutenance
+## Améliorations
 
-Après la soutenance, nous avons corrigé deux faiblesses du système et testé une troisième piste. Chaque changement est mesuré sur des données qui n'ont servi ni à l'apprendre ni à le régler ; un changement qui ne fait pas mieux n'est pas gardé.
+Dans une seconde version, nous avons corrigé deux faiblesses du système et testé une troisième piste. Chaque changement est mesuré sur des données qui n'ont servi ni à l'apprendre ni à le régler ; un changement qui ne fait pas mieux n'est pas gardé.
 
 **Ce qui a changé**
 
@@ -138,8 +138,8 @@ demo_onnx/                démo ONNX sur processeur, avec vérité terrain
 videos/                   les trois vidéos de démo finale (et les sources des extraits)
 tests/banc_3d/            ville simulée Gazebo : monde, scripts, résultats
 tests/videos_reelles/     journaux des démonstrations sur vidéos réelles
-ameliorations/            améliorations après la soutenance, leurs mesures, notebook Kaggle
-docs/                     rapport et présentation de soutenance (PDF)
+ameliorations/            améliorations, leurs mesures, notebook Kaggle
+docs/                     rapport et présentation (PDF)
 ```
 ## Limites connues
 

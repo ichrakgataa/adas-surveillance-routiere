@@ -20,7 +20,7 @@ while fi < dur * fps:
         counts[name]["panneaux"] = counts[name].get("panneaux", 0) + len(R["signs"])
         v = pipe.draw(img, R, 1 / max(dt, 1e-6))
         bar = np.full((52, v.shape[1], 3), (30, 30, 30), np.uint8)
-        label = "AVANT : version de la soutenance" if name == "AVANT" else "APRES : panneaux M3 v2 + feux CNN"
+        label = "AVANT : version initiale" if name == "AVANT" else "APRES : panneaux M3 v2 + feux CNN"
         cv2.putText(bar, label, (14, 36), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (90, 200, 255) if name == "APRES" else (200, 200, 200), 2, cv2.LINE_AA)
         views.append(np.vstack([bar, v]))
     frame = np.hstack([views[0], np.full((views[0].shape[0], 8, 3), 255, np.uint8), views[1]])
