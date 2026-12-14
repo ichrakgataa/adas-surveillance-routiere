@@ -1,0 +1,28 @@
+Résumé des performances (démonstration QUALITATIVE : la vidéo n'a pas de vérité terrain,
+donc ni précision, ni rappel, ni F1, ni mAP ne sont calculés ici).
+
+Images traitées : 1778 (60.0 s de vidéo à 29.6 img/s)
+Matériel : Tesla T4 | YOLO11n 1280 px, seuil 0.1
+Temps YOLO par image : médiane 17.9 ms, 95e centile 20.1 ms
+Temps total par image : médiane 132.3 ms (7.6 img/s hors dessin)
+
+Détections (toutes images confondues) :
+  car : 23843
+  pieton : 6483
+  feu eteint : 3180
+  cycliste : 1081
+  feu vert : 849
+  truck : 645
+  feu rouge : 170
+  feu orange : 103
+  bus : 24
+
+Pistes de piétons / cyclistes distinctes : 216
+
+États de l'AEB virtuel (règle de démonstration, images) :
+  WARNING : 847 (48%)
+  NORMAL : 645 (36%)
+  BRAKING : 286 (16%)
+
+Rappel : véhicules, feux et cyclistes sont des classes du même modèle mais ne sont pas évalués dans le rapport ;
+les panneaux (GTSRB, allemands) ne valent rien sur des panneaux nord-américains.

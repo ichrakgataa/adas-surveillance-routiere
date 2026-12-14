@@ -5,3 +5,5 @@ demo_output/
 runs/
 *.mp4
 .env
+!videos/*.mp4
+!demo_onnx/*.mp4

@@ -1,0 +1,87 @@
+vrai,h,candidat,detecte,classe_detectee,cnn_sur_crop_gt
+Limite 50,14.0,False,False,,Limite 50
+Limite 50,15.0,False,False,,Limite 50
+Limite 50,15.0,False,False,,Limite 50
+Limite 50,16.0,False,False,,Limite 50
+Limite 50,16.0,False,False,,Limite 50
+Limite 50,18.0,False,False,,Limite 50
+Limite 50,18.0,False,False,,Limite 50
+Limite 50,18.0,False,False,,Limite 50
+Limite 50,20.0,False,False,,Limite 50
+Limite 50,20.0,False,False,,Limite 50
+Limite 50,21.0,False,False,,Limite 50
+Limite 50,22.0,False,False,,Limite 50
+Limite 50,23.0,False,False,,Limite 50
+Limite 50,24.0,False,False,,Limite 50
+Limite 50,25.0,False,False,,Limite 50
+Limite 50,26.0,False,False,,Limite 50
+Limite 50,28.0,False,False,,Limite 50
+Limite 50,29.0,False,False,,Limite 50
+Limite 50,31.0,False,False,,Limite 50
+Limite 50,33.0,False,False,,Limite 50
+Limite 50,36.0,False,False,,Limite 50
+Limite 50,38.0,False,False,,Limite 50
+Limite 50,41.0,False,False,,Limite 50
+Limite 50,45.0,False,False,,Limite 50
+Limite 50,49.0,False,False,,Limite 50
+Limite 50,54.0,False,False,,Limite 50
+Limite 50,61.0,False,False,,Limite 50
+Limite 50,69.0,False,False,,Limite 50
+Limite 50,79.0,False,False,,Circulation interdite
+Limite 30,8.0,False,False,,Interdit >3.5t
+Limite 30,8.0,False,False,,Fin interdiction dépasser >3.5t
+Limite 30,8.0,False,False,,Fin interdiction dépasser >3.5t
+Limite 30,8.0,False,False,,Fin interdiction dépasser >3.5t
+Limite 30,8.0,False,False,,Interdit dépasser >3.5t
+Limite 30,9.0,False,False,,Interdit dépasser >3.5t
+Limite 30,8.0,False,False,,Fin interdiction dépasser >3.5t
+Limite 30,8.0,False,False,,Fin interdiction dépasser >3.5t
+Limite 30,9.0,False,False,,Interdit dépasser >3.5t
+Limite 30,9.0,False,False,,Interdit dépasser >3.5t
+Limite 30,10.0,False,False,,Fin interdiction dépasser >3.5t
+Limite 30,9.0,False,False,,Fin interdiction dépasser >3.5t
+Limite 30,9.0,False,False,,Fin limite 80
+Limite 30,10.0,False,False,,Fin limite 80
+Limite 30,10.0,False,False,,Fin interdiction dépasser >3.5t
+Limite 30,11.0,False,False,,Limite 60
+Limite 30,10.0,False,False,,Limite 30
+Limite 30,11.0,False,False,,Circulation interdite
+Limite 30,11.0,False,False,,Fin interdiction dépasser >3.5t
+Limite 30,12.0,False,False,,Limite 30
+Limite 30,11.0,False,False,,Limite 30
+Limite 30,12.0,False,False,,Fin limite 80
+Limite 30,12.0,False,False,,Limite 80
+Limite 30,12.0,False,False,,Limite 80
+Limite 30,13.0,False,False,,Limite 30
+Limite 30,14.0,False,False,,Interdit dépasser >3.5t
+Limite 30,13.0,False,False,,Fin limite 80
+Limite 30,14.0,False,False,,Limite 30
+Limite 30,14.0,False,False,,Limite 30
+Limite 30,15.0,False,False,,Limite 80
+Limite 30,15.0,False,False,,Limite 30
+Limite 30,16.0,False,False,,Limite 30
+Limite 30,16.0,False,False,,Limite 30
+Limite 30,17.0,False,False,,Limite 30
+Limite 30,17.0,False,False,,Limite 30
+Limite 30,18.0,False,False,,Limite 30
+Limite 30,19.0,False,False,,Limite 30
+Limite 30,20.0,False,False,,Limite 30
+Limite 30,20.0,False,False,,Limite 30
+Limite 30,21.0,False,False,,Limite 30
+Limite 30,22.0,False,False,,Limite 30
+Limite 30,23.0,False,False,,Limite 30
+Limite 30,25.0,False,False,,Limite 30
+Limite 30,26.0,False,False,,Limite 30
+Limite 30,27.0,False,False,,Limite 30
+Limite 30,29.0,False,False,,Limite 30
+Limite 30,31.0,False,False,,Limite 30
+Limite 30,33.0,False,False,,Limite 30
+Limite 30,35.0,False,False,,Limite 30
+Limite 30,38.0,False,False,,Limite 30
+Limite 30,41.0,False,False,,Limite 30
+Limite 30,44.0,False,False,,Limite 30
+Limite 30,48.0,False,False,,Limite 30
+Limite 30,53.0,False,False,,Limite 30
+Limite 30,59.0,False,False,,Limite 30
+Limite 30,67.0,False,False,,Limite 30
+Limite 30,76.0,False,False,,Circulation interdite

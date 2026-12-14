@@ -1,0 +1,13 @@
+variante,taille,n,detectes,justes
+A notebook (ouverture 5x5),< 15 px,30,0.0,0.0
+A notebook (ouverture 5x5),15-25 px,26,0.0,0.0
+A notebook (ouverture 5x5),>= 25 px,30,0.0,0.0
+B + contexte YOLO,< 15 px,30,0.0,0.0
+B + contexte YOLO,15-25 px,26,0.308,0.308
+B + contexte YOLO,>= 25 px,30,0.933,0.933
+B sans ouverture,< 15 px,30,0.0,0.0
+B sans ouverture,15-25 px,26,0.308,0.308
+B sans ouverture,>= 25 px,30,0.933,0.933
+C ouverture 3x3,< 15 px,30,0.0,0.0
+C ouverture 3x3,15-25 px,26,0.0,0.0
+C ouverture 3x3,>= 25 px,30,0.3,0.3

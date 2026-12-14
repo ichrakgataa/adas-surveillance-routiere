@@ -1,0 +1,1653 @@
+t,cond,tranche,h,detecte,fp
+0.02,jour,_fp,0.0,False,0.0
+0.02,nuit (simulée),_fp,0.0,False,0.0
+0.02,pluie (simulée),_fp,0.0,False,0.0
+0.02,brouillard (simulé),_fp,0.0,False,0.0
+0.2,jour,éloigné,21.0,True,
+0.2,jour,_fp,0.0,False,0.0
+0.2,nuit (simulée),éloigné,21.0,False,
+0.2,nuit (simulée),_fp,0.0,False,0.0
+0.2,pluie (simulée),éloigné,21.0,True,
+0.2,pluie (simulée),_fp,0.0,False,0.0
+0.2,brouillard (simulé),éloigné,21.0,False,
+0.2,brouillard (simulé),_fp,0.0,False,0.0
+0.4,jour,éloigné,20.0,True,
+0.4,jour,_fp,0.0,False,0.0
+0.4,nuit (simulée),éloigné,20.0,True,
+0.4,nuit (simulée),_fp,0.0,False,0.0
+0.4,pluie (simulée),éloigné,20.0,True,
+0.4,pluie (simulée),_fp,0.0,False,0.0
+0.4,brouillard (simulé),éloigné,20.0,True,
+0.4,brouillard (simulé),_fp,0.0,False,0.0
+0.6,jour,éloigné,18.0,True,
+0.6,jour,_fp,0.0,False,2.0
+0.6,nuit (simulée),éloigné,18.0,True,
+0.6,nuit (simulée),_fp,0.0,False,0.0
+0.6,pluie (simulée),éloigné,18.0,True,
+0.6,pluie (simulée),_fp,0.0,False,0.0
+0.6,brouillard (simulé),éloigné,18.0,True,
+0.6,brouillard (simulé),_fp,0.0,False,0.0
+0.8,jour,éloigné,20.0,True,
+0.8,jour,_fp,0.0,False,0.0
+0.8,nuit (simulée),éloigné,20.0,True,
+0.8,nuit (simulée),_fp,0.0,False,0.0
+0.8,pluie (simulée),éloigné,20.0,True,
+0.8,pluie (simulée),_fp,0.0,False,0.0
+0.8,brouillard (simulé),éloigné,20.0,True,
+0.8,brouillard (simulé),_fp,0.0,False,0.0
+1.0,jour,éloigné,24.0,True,
+1.0,jour,_fp,0.0,False,1.0
+1.0,nuit (simulée),éloigné,24.0,True,
+1.0,nuit (simulée),_fp,0.0,False,0.0
+1.0,pluie (simulée),éloigné,24.0,True,
+1.0,pluie (simulée),_fp,0.0,False,0.0
+1.0,brouillard (simulé),éloigné,24.0,True,
+1.0,brouillard (simulé),_fp,0.0,False,0.0
+1.2,jour,éloigné,24.0,True,
+1.2,jour,_fp,0.0,False,1.0
+1.2,nuit (simulée),éloigné,24.0,True,
+1.2,nuit (simulée),_fp,0.0,False,1.0
+1.2,pluie (simulée),éloigné,24.0,True,
+1.2,pluie (simulée),_fp,0.0,False,1.0
+1.2,brouillard (simulé),éloigné,24.0,True,
+1.2,brouillard (simulé),_fp,0.0,False,1.0
+1.4,jour,éloigné,24.0,False,
+1.4,jour,_fp,0.0,False,0.0
+1.4,nuit (simulée),éloigné,24.0,True,
+1.4,nuit (simulée),_fp,0.0,False,0.0
+1.4,pluie (simulée),éloigné,24.0,True,
+1.4,pluie (simulée),_fp,0.0,False,0.0
+1.4,brouillard (simulé),éloigné,24.0,True,
+1.4,brouillard (simulé),_fp,0.0,False,0.0
+1.6,jour,éloigné,23.0,True,
+1.6,jour,_fp,0.0,False,1.0
+1.6,nuit (simulée),éloigné,23.0,True,
+1.6,nuit (simulée),_fp,0.0,False,0.0
+1.6,pluie (simulée),éloigné,23.0,True,
+1.6,pluie (simulée),_fp,0.0,False,0.0
+1.6,brouillard (simulé),éloigné,23.0,True,
+1.6,brouillard (simulé),_fp,0.0,False,0.0
+1.8,jour,éloigné,21.0,True,
+1.8,jour,_fp,0.0,False,2.0
+1.8,nuit (simulée),éloigné,21.0,True,
+1.8,nuit (simulée),_fp,0.0,False,0.0
+1.8,pluie (simulée),éloigné,21.0,True,
+1.8,pluie (simulée),_fp,0.0,False,0.0
+1.8,brouillard (simulé),éloigné,21.0,True,
+1.8,brouillard (simulé),_fp,0.0,False,2.0
+2.0,jour,éloigné,28.0,False,
+2.0,jour,_fp,0.0,False,2.0
+2.0,nuit (simulée),éloigné,28.0,False,
+2.0,nuit (simulée),_fp,0.0,False,0.0
+2.0,pluie (simulée),éloigné,28.0,False,
+2.0,pluie (simulée),_fp,0.0,False,0.0
+2.0,brouillard (simulé),éloigné,28.0,False,
+2.0,brouillard (simulé),_fp,0.0,False,1.0
+2.2,jour,éloigné,30.0,True,
+2.2,jour,_fp,0.0,False,2.0
+2.2,nuit (simulée),éloigné,30.0,True,
+2.2,nuit (simulée),_fp,0.0,False,0.0
+2.2,pluie (simulée),éloigné,30.0,True,
+2.2,pluie (simulée),_fp,0.0,False,0.0
+2.2,brouillard (simulé),éloigné,30.0,True,
+2.2,brouillard (simulé),_fp,0.0,False,1.0
+2.4,jour,éloigné,31.0,True,
+2.4,jour,_fp,0.0,False,2.0
+2.4,nuit (simulée),éloigné,31.0,True,
+2.4,nuit (simulée),_fp,0.0,False,0.0
+2.4,pluie (simulée),éloigné,31.0,True,
+2.4,pluie (simulée),_fp,0.0,False,1.0
+2.4,brouillard (simulé),éloigné,31.0,True,
+2.4,brouillard (simulé),_fp,0.0,False,0.0
+2.6,jour,éloigné,30.0,True,
+2.6,jour,_fp,0.0,False,2.0
+2.6,nuit (simulée),éloigné,30.0,True,
+2.6,nuit (simulée),_fp,0.0,False,1.0
+2.6,pluie (simulée),éloigné,30.0,True,
+2.6,pluie (simulée),_fp,0.0,False,1.0
+2.6,brouillard (simulé),éloigné,30.0,True,
+2.6,brouillard (simulé),_fp,0.0,False,1.0
+2.8,jour,éloigné,31.0,True,
+2.8,jour,_fp,0.0,False,2.0
+2.8,nuit (simulée),éloigné,31.0,True,
+2.8,nuit (simulée),_fp,0.0,False,1.0
+2.8,pluie (simulée),éloigné,31.0,True,
+2.8,pluie (simulée),_fp,0.0,False,1.0
+2.8,brouillard (simulé),éloigné,31.0,True,
+2.8,brouillard (simulé),_fp,0.0,False,2.0
+3.0,jour,éloigné,29.0,True,
+3.0,jour,_fp,0.0,False,2.0
+3.0,nuit (simulée),éloigné,29.0,True,
+3.0,nuit (simulée),_fp,0.0,False,1.0
+3.0,pluie (simulée),éloigné,29.0,True,
+3.0,pluie (simulée),_fp,0.0,False,2.0
+3.0,brouillard (simulé),éloigné,29.0,True,
+3.0,brouillard (simulé),_fp,0.0,False,2.0
+3.2,jour,éloigné,36.0,True,
+3.2,jour,_fp,0.0,False,1.0
+3.2,nuit (simulée),éloigné,36.0,False,
+3.2,nuit (simulée),_fp,0.0,False,0.0
+3.2,pluie (simulée),éloigné,36.0,True,
+3.2,pluie (simulée),_fp,0.0,False,1.0
+3.2,brouillard (simulé),éloigné,36.0,True,
+3.2,brouillard (simulé),_fp,0.0,False,1.0
+3.4,jour,éloigné,37.0,True,
+3.4,jour,_fp,0.0,False,1.0
+3.4,nuit (simulée),éloigné,37.0,False,
+3.4,nuit (simulée),_fp,0.0,False,0.0
+3.4,pluie (simulée),éloigné,37.0,True,
+3.4,pluie (simulée),_fp,0.0,False,1.0
+3.4,brouillard (simulé),éloigné,37.0,True,
+3.4,brouillard (simulé),_fp,0.0,False,1.0
+3.6,jour,intermédiaire,38.0,True,
+3.6,jour,_fp,0.0,False,2.0
+3.6,nuit (simulée),intermédiaire,38.0,False,
+3.6,nuit (simulée),_fp,0.0,False,0.0
+3.6,pluie (simulée),intermédiaire,38.0,True,
+3.6,pluie (simulée),_fp,0.0,False,2.0
+3.6,brouillard (simulé),intermédiaire,38.0,True,
+3.6,brouillard (simulé),_fp,0.0,False,1.0
+3.8,jour,éloigné,37.0,True,
+3.8,jour,_fp,0.0,False,2.0
+3.8,nuit (simulée),éloigné,37.0,True,
+3.8,nuit (simulée),_fp,0.0,False,1.0
+3.8,pluie (simulée),éloigné,37.0,True,
+3.8,pluie (simulée),_fp,0.0,False,1.0
+3.8,brouillard (simulé),éloigné,37.0,True,
+3.8,brouillard (simulé),_fp,0.0,False,1.0
+4.0,jour,éloigné,15.0,True,
+4.0,jour,éloigné,34.0,True,
+4.0,jour,_fp,0.0,False,0.0
+4.0,nuit (simulée),éloigné,15.0,True,
+4.0,nuit (simulée),éloigné,34.0,True,
+4.0,nuit (simulée),_fp,0.0,False,0.0
+4.0,pluie (simulée),éloigné,15.0,True,
+4.0,pluie (simulée),éloigné,34.0,True,
+4.0,pluie (simulée),_fp,0.0,False,0.0
+4.0,brouillard (simulé),éloigné,15.0,False,
+4.0,brouillard (simulé),éloigné,34.0,True,
+4.0,brouillard (simulé),_fp,0.0,False,0.0
+4.2,jour,éloigné,15.0,True,
+4.2,jour,éloigné,35.0,True,
+4.2,jour,_fp,0.0,False,2.0
+4.2,nuit (simulée),éloigné,15.0,True,
+4.2,nuit (simulée),éloigné,35.0,True,
+4.2,nuit (simulée),_fp,0.0,False,0.0
+4.2,pluie (simulée),éloigné,15.0,True,
+4.2,pluie (simulée),éloigné,35.0,True,
+4.2,pluie (simulée),_fp,0.0,False,1.0
+4.2,brouillard (simulé),éloigné,15.0,True,
+4.2,brouillard (simulé),éloigné,35.0,True,
+4.2,brouillard (simulé),_fp,0.0,False,0.0
+4.4,jour,éloigné,15.0,True,
+4.4,jour,intermédiaire,44.0,True,
+4.4,jour,_fp,0.0,False,0.0
+4.4,nuit (simulée),éloigné,15.0,True,
+4.4,nuit (simulée),intermédiaire,44.0,True,
+4.4,nuit (simulée),_fp,0.0,False,1.0
+4.4,pluie (simulée),éloigné,15.0,True,
+4.4,pluie (simulée),intermédiaire,44.0,True,
+4.4,pluie (simulée),_fp,0.0,False,0.0
+4.4,brouillard (simulé),éloigné,15.0,True,
+4.4,brouillard (simulé),intermédiaire,44.0,True,
+4.4,brouillard (simulé),_fp,0.0,False,0.0
+4.6,jour,éloigné,17.0,True,
+4.6,jour,intermédiaire,46.0,True,
+4.6,jour,_fp,0.0,False,0.0
+4.6,nuit (simulée),éloigné,17.0,True,
+4.6,nuit (simulée),intermédiaire,46.0,True,
+4.6,nuit (simulée),_fp,0.0,False,0.0
+4.6,pluie (simulée),éloigné,17.0,True,
+4.6,pluie (simulée),intermédiaire,46.0,True,
+4.6,pluie (simulée),_fp,0.0,False,0.0
+4.6,brouillard (simulé),éloigné,17.0,True,
+4.6,brouillard (simulé),intermédiaire,46.0,True,
+4.6,brouillard (simulé),_fp,0.0,False,0.0
+4.8,jour,éloigné,19.0,True,
+4.8,jour,intermédiaire,47.0,True,
+4.8,jour,_fp,0.0,False,1.0
+4.8,nuit (simulée),éloigné,19.0,True,
+4.8,nuit (simulée),intermédiaire,47.0,True,
+4.8,nuit (simulée),_fp,0.0,False,1.0
+4.8,pluie (simulée),éloigné,19.0,True,
+4.8,pluie (simulée),intermédiaire,47.0,True,
+4.8,pluie (simulée),_fp,0.0,False,0.0
+4.8,brouillard (simulé),éloigné,19.0,True,
+4.8,brouillard (simulé),intermédiaire,47.0,True,
+4.8,brouillard (simulé),_fp,0.0,False,3.0
+5.0,jour,éloigné,20.0,True,
+5.0,jour,intermédiaire,46.0,True,
+5.0,jour,_fp,0.0,False,0.0
+5.0,nuit (simulée),éloigné,20.0,True,
+5.0,nuit (simulée),intermédiaire,46.0,True,
+5.0,nuit (simulée),_fp,0.0,False,0.0
+5.0,pluie (simulée),éloigné,20.0,True,
+5.0,pluie (simulée),intermédiaire,46.0,True,
+5.0,pluie (simulée),_fp,0.0,False,0.0
+5.0,brouillard (simulé),éloigné,20.0,True,
+5.0,brouillard (simulé),intermédiaire,46.0,True,
+5.0,brouillard (simulé),_fp,0.0,False,0.0
+5.2,jour,éloigné,20.0,True,
+5.2,jour,intermédiaire,44.0,True,
+5.2,jour,_fp,0.0,False,1.0
+5.2,nuit (simulée),éloigné,20.0,True,
+5.2,nuit (simulée),intermédiaire,44.0,True,
+5.2,nuit (simulée),_fp,0.0,False,0.0
+5.2,pluie (simulée),éloigné,20.0,True,
+5.2,pluie (simulée),intermédiaire,44.0,True,
+5.2,pluie (simulée),_fp,0.0,False,1.0
+5.2,brouillard (simulé),éloigné,20.0,True,
+5.2,brouillard (simulé),intermédiaire,44.0,True,
+5.2,brouillard (simulé),_fp,0.0,False,0.0
+5.4,jour,éloigné,21.0,True,
+5.4,jour,intermédiaire,53.0,True,
+5.4,jour,_fp,0.0,False,1.0
+5.4,nuit (simulée),éloigné,21.0,False,
+5.4,nuit (simulée),intermédiaire,53.0,True,
+5.4,nuit (simulée),_fp,0.0,False,2.0
+5.4,pluie (simulée),éloigné,21.0,True,
+5.4,pluie (simulée),intermédiaire,53.0,True,
+5.4,pluie (simulée),_fp,0.0,False,0.0
+5.4,brouillard (simulé),éloigné,21.0,True,
+5.4,brouillard (simulé),intermédiaire,53.0,True,
+5.4,brouillard (simulé),_fp,0.0,False,1.0
+5.6,jour,éloigné,21.0,True,
+5.6,jour,intermédiaire,59.0,True,
+5.6,jour,_fp,0.0,False,1.0
+5.6,nuit (simulée),éloigné,21.0,True,
+5.6,nuit (simulée),intermédiaire,59.0,True,
+5.6,nuit (simulée),_fp,0.0,False,1.0
+5.6,pluie (simulée),éloigné,21.0,True,
+5.6,pluie (simulée),intermédiaire,59.0,True,
+5.6,pluie (simulée),_fp,0.0,False,1.0
+5.6,brouillard (simulé),éloigné,21.0,True,
+5.6,brouillard (simulé),intermédiaire,59.0,True,
+5.6,brouillard (simulé),_fp,0.0,False,1.0
+5.8,jour,éloigné,21.0,True,
+5.8,jour,intermédiaire,60.0,True,
+5.8,jour,_fp,0.0,False,1.0
+5.8,nuit (simulée),éloigné,21.0,True,
+5.8,nuit (simulée),intermédiaire,60.0,True,
+5.8,nuit (simulée),_fp,0.0,False,0.0
+5.8,pluie (simulée),éloigné,21.0,True,
+5.8,pluie (simulée),intermédiaire,60.0,True,
+5.8,pluie (simulée),_fp,0.0,False,0.0
+5.8,brouillard (simulé),éloigné,21.0,True,
+5.8,brouillard (simulé),intermédiaire,60.0,True,
+5.8,brouillard (simulé),_fp,0.0,False,1.0
+6.0,jour,éloigné,22.0,True,
+6.0,jour,intermédiaire,61.0,True,
+6.0,jour,_fp,0.0,False,3.0
+6.0,nuit (simulée),éloigné,22.0,True,
+6.0,nuit (simulée),intermédiaire,61.0,True,
+6.0,nuit (simulée),_fp,0.0,False,0.0
+6.0,pluie (simulée),éloigné,22.0,True,
+6.0,pluie (simulée),intermédiaire,61.0,True,
+6.0,pluie (simulée),_fp,0.0,False,1.0
+6.0,brouillard (simulé),éloigné,22.0,True,
+6.0,brouillard (simulé),intermédiaire,61.0,True,
+6.0,brouillard (simulé),_fp,0.0,False,1.0
+6.2,jour,éloigné,22.0,True,
+6.2,jour,intermédiaire,60.0,True,
+6.2,jour,_fp,0.0,False,1.0
+6.2,nuit (simulée),éloigné,22.0,True,
+6.2,nuit (simulée),intermédiaire,60.0,True,
+6.2,nuit (simulée),_fp,0.0,False,1.0
+6.2,pluie (simulée),éloigné,22.0,True,
+6.2,pluie (simulée),intermédiaire,60.0,True,
+6.2,pluie (simulée),_fp,0.0,False,1.0
+6.2,brouillard (simulé),éloigné,22.0,True,
+6.2,brouillard (simulé),intermédiaire,60.0,True,
+6.2,brouillard (simulé),_fp,0.0,False,1.0
+6.4,jour,éloigné,24.0,True,
+6.4,jour,intermédiaire,68.0,True,
+6.4,jour,_fp,0.0,False,1.0
+6.4,nuit (simulée),éloigné,24.0,True,
+6.4,nuit (simulée),intermédiaire,68.0,True,
+6.4,nuit (simulée),_fp,0.0,False,0.0
+6.4,pluie (simulée),éloigné,24.0,True,
+6.4,pluie (simulée),intermédiaire,68.0,True,
+6.4,pluie (simulée),_fp,0.0,False,0.0
+6.4,brouillard (simulé),éloigné,24.0,True,
+6.4,brouillard (simulé),intermédiaire,68.0,True,
+6.4,brouillard (simulé),_fp,0.0,False,1.0
+6.6,jour,éloigné,24.0,True,
+6.6,jour,proche,81.0,True,
+6.6,jour,_fp,0.0,False,1.0
+6.6,nuit (simulée),éloigné,24.0,True,
+6.6,nuit (simulée),proche,81.0,True,
+6.6,nuit (simulée),_fp,0.0,False,0.0
+6.6,pluie (simulée),éloigné,24.0,True,
+6.6,pluie (simulée),proche,81.0,True,
+6.6,pluie (simulée),_fp,0.0,False,1.0
+6.6,brouillard (simulé),éloigné,24.0,True,
+6.6,brouillard (simulé),proche,81.0,True,
+6.6,brouillard (simulé),_fp,0.0,False,1.0
+6.8,jour,éloigné,24.0,True,
+6.8,jour,proche,87.0,True,
+6.8,jour,_fp,0.0,False,1.0
+6.8,nuit (simulée),éloigné,24.0,True,
+6.8,nuit (simulée),proche,87.0,True,
+6.8,nuit (simulée),_fp,0.0,False,0.0
+6.8,pluie (simulée),éloigné,24.0,True,
+6.8,pluie (simulée),proche,87.0,True,
+6.8,pluie (simulée),_fp,0.0,False,1.0
+6.8,brouillard (simulé),éloigné,24.0,True,
+6.8,brouillard (simulé),proche,87.0,True,
+6.8,brouillard (simulé),_fp,0.0,False,1.0
+7.0,jour,éloigné,25.0,True,
+7.0,jour,proche,92.0,True,
+7.0,jour,_fp,0.0,False,0.0
+7.0,nuit (simulée),éloigné,25.0,True,
+7.0,nuit (simulée),proche,92.0,True,
+7.0,nuit (simulée),_fp,0.0,False,0.0
+7.0,pluie (simulée),éloigné,25.0,True,
+7.0,pluie (simulée),proche,92.0,True,
+7.0,pluie (simulée),_fp,0.0,False,0.0
+7.0,brouillard (simulé),éloigné,25.0,True,
+7.0,brouillard (simulé),proche,92.0,True,
+7.0,brouillard (simulé),_fp,0.0,False,0.0
+7.2,jour,éloigné,24.0,True,
+7.2,jour,proche,93.0,True,
+7.2,jour,_fp,0.0,False,0.0
+7.2,nuit (simulée),éloigné,24.0,True,
+7.2,nuit (simulée),proche,93.0,True,
+7.2,nuit (simulée),_fp,0.0,False,0.0
+7.2,pluie (simulée),éloigné,24.0,True,
+7.2,pluie (simulée),proche,93.0,True,
+7.2,pluie (simulée),_fp,0.0,False,0.0
+7.2,brouillard (simulé),éloigné,24.0,True,
+7.2,brouillard (simulé),proche,93.0,True,
+7.2,brouillard (simulé),_fp,0.0,False,0.0
+7.4,jour,éloigné,25.0,True,
+7.4,jour,proche,89.0,True,
+7.4,jour,_fp,0.0,False,0.0
+7.4,nuit (simulée),éloigné,25.0,True,
+7.4,nuit (simulée),proche,89.0,True,
+7.4,nuit (simulée),_fp,0.0,False,0.0
+7.4,pluie (simulée),éloigné,25.0,True,
+7.4,pluie (simulée),proche,89.0,True,
+7.4,pluie (simulée),_fp,0.0,False,0.0
+7.4,brouillard (simulé),éloigné,25.0,True,
+7.4,brouillard (simulé),proche,89.0,True,
+7.4,brouillard (simulé),_fp,0.0,False,0.0
+7.6,jour,éloigné,25.0,True,
+7.6,jour,proche,89.0,True,
+7.6,jour,_fp,0.0,False,0.0
+7.6,nuit (simulée),éloigné,25.0,False,
+7.6,nuit (simulée),proche,89.0,True,
+7.6,nuit (simulée),_fp,0.0,False,0.0
+7.6,pluie (simulée),éloigné,25.0,True,
+7.6,pluie (simulée),proche,89.0,True,
+7.6,pluie (simulée),_fp,0.0,False,0.0
+7.6,brouillard (simulé),éloigné,25.0,False,
+7.6,brouillard (simulé),proche,89.0,True,
+7.6,brouillard (simulé),_fp,0.0,False,0.0
+7.8,jour,éloigné,26.0,True,
+7.8,jour,_fp,0.0,False,0.0
+7.8,nuit (simulée),éloigné,26.0,False,
+7.8,nuit (simulée),_fp,0.0,False,0.0
+7.8,pluie (simulée),éloigné,26.0,False,
+7.8,pluie (simulée),_fp,0.0,False,0.0
+7.8,brouillard (simulé),éloigné,26.0,True,
+7.8,brouillard (simulé),_fp,0.0,False,0.0
+8.0,jour,éloigné,27.0,True,
+8.0,jour,_fp,0.0,False,0.0
+8.0,nuit (simulée),éloigné,27.0,False,
+8.0,nuit (simulée),_fp,0.0,False,0.0
+8.0,pluie (simulée),éloigné,27.0,False,
+8.0,pluie (simulée),_fp,0.0,False,0.0
+8.0,brouillard (simulé),éloigné,27.0,True,
+8.0,brouillard (simulé),_fp,0.0,False,0.0
+8.2,jour,éloigné,27.0,True,
+8.2,jour,_fp,0.0,False,0.0
+8.2,nuit (simulée),éloigné,27.0,True,
+8.2,nuit (simulée),_fp,0.0,False,0.0
+8.2,pluie (simulée),éloigné,27.0,True,
+8.2,pluie (simulée),_fp,0.0,False,0.0
+8.2,brouillard (simulé),éloigné,27.0,True,
+8.2,brouillard (simulé),_fp,0.0,False,0.0
+8.4,jour,éloigné,28.0,True,
+8.4,jour,_fp,0.0,False,0.0
+8.4,nuit (simulée),éloigné,28.0,True,
+8.4,nuit (simulée),_fp,0.0,False,0.0
+8.4,pluie (simulée),éloigné,28.0,True,
+8.4,pluie (simulée),_fp,0.0,False,0.0
+8.4,brouillard (simulé),éloigné,28.0,True,
+8.4,brouillard (simulé),_fp,0.0,False,0.0
+8.6,jour,éloigné,29.0,True,
+8.6,jour,_fp,0.0,False,0.0
+8.6,nuit (simulée),éloigné,29.0,True,
+8.6,nuit (simulée),_fp,0.0,False,0.0
+8.6,pluie (simulée),éloigné,29.0,True,
+8.6,pluie (simulée),_fp,0.0,False,0.0
+8.6,brouillard (simulé),éloigné,29.0,True,
+8.6,brouillard (simulé),_fp,0.0,False,0.0
+8.8,jour,éloigné,28.0,True,
+8.8,jour,_fp,0.0,False,0.0
+8.8,nuit (simulée),éloigné,28.0,True,
+8.8,nuit (simulée),_fp,0.0,False,0.0
+8.8,pluie (simulée),éloigné,28.0,True,
+8.8,pluie (simulée),_fp,0.0,False,0.0
+8.8,brouillard (simulé),éloigné,28.0,True,
+8.8,brouillard (simulé),_fp,0.0,False,0.0
+9.0,jour,éloigné,28.0,True,
+9.0,jour,_fp,0.0,False,0.0
+9.0,nuit (simulée),éloigné,28.0,True,
+9.0,nuit (simulée),_fp,0.0,False,0.0
+9.0,pluie (simulée),éloigné,28.0,True,
+9.0,pluie (simulée),_fp,0.0,False,0.0
+9.0,brouillard (simulé),éloigné,28.0,True,
+9.0,brouillard (simulé),_fp,0.0,False,0.0
+9.2,jour,éloigné,28.0,True,
+9.2,jour,_fp,0.0,False,0.0
+9.2,nuit (simulée),éloigné,28.0,True,
+9.2,nuit (simulée),_fp,0.0,False,0.0
+9.2,pluie (simulée),éloigné,28.0,True,
+9.2,pluie (simulée),_fp,0.0,False,0.0
+9.2,brouillard (simulé),éloigné,28.0,True,
+9.2,brouillard (simulé),_fp,0.0,False,0.0
+9.4,jour,éloigné,29.0,True,
+9.4,jour,_fp,0.0,False,0.0
+9.4,nuit (simulée),éloigné,29.0,True,
+9.4,nuit (simulée),_fp,0.0,False,0.0
+9.4,pluie (simulée),éloigné,29.0,True,
+9.4,pluie (simulée),_fp,0.0,False,0.0
+9.4,brouillard (simulé),éloigné,29.0,True,
+9.4,brouillard (simulé),_fp,0.0,False,0.0
+9.6,jour,éloigné,30.0,True,
+9.6,jour,_fp,0.0,False,0.0
+9.6,nuit (simulée),éloigné,30.0,True,
+9.6,nuit (simulée),_fp,0.0,False,0.0
+9.6,pluie (simulée),éloigné,30.0,True,
+9.6,pluie (simulée),_fp,0.0,False,0.0
+9.6,brouillard (simulé),éloigné,30.0,True,
+9.6,brouillard (simulé),_fp,0.0,False,0.0
+9.8,jour,éloigné,31.0,True,
+9.8,jour,_fp,0.0,False,0.0
+9.8,nuit (simulée),éloigné,31.0,False,
+9.8,nuit (simulée),_fp,0.0,False,0.0
+9.8,pluie (simulée),éloigné,31.0,True,
+9.8,pluie (simulée),_fp,0.0,False,0.0
+9.8,brouillard (simulé),éloigné,31.0,True,
+9.8,brouillard (simulé),_fp,0.0,False,0.0
+10.0,jour,éloigné,32.0,True,
+10.0,jour,_fp,0.0,False,0.0
+10.0,nuit (simulée),éloigné,32.0,False,
+10.0,nuit (simulée),_fp,0.0,False,0.0
+10.0,pluie (simulée),éloigné,32.0,False,
+10.0,pluie (simulée),_fp,0.0,False,0.0
+10.0,brouillard (simulé),éloigné,32.0,True,
+10.0,brouillard (simulé),_fp,0.0,False,0.0
+10.2,jour,éloigné,34.0,False,
+10.2,jour,_fp,0.0,False,0.0
+10.2,nuit (simulée),éloigné,34.0,False,
+10.2,nuit (simulée),_fp,0.0,False,0.0
+10.2,pluie (simulée),éloigné,34.0,False,
+10.2,pluie (simulée),_fp,0.0,False,0.0
+10.2,brouillard (simulé),éloigné,34.0,False,
+10.2,brouillard (simulé),_fp,0.0,False,0.0
+10.4,jour,intermédiaire,39.0,True,
+10.4,jour,_fp,0.0,False,0.0
+10.4,nuit (simulée),intermédiaire,39.0,True,
+10.4,nuit (simulée),_fp,0.0,False,0.0
+10.4,pluie (simulée),intermédiaire,39.0,True,
+10.4,pluie (simulée),_fp,0.0,False,0.0
+10.4,brouillard (simulé),intermédiaire,39.0,True,
+10.4,brouillard (simulé),_fp,0.0,False,0.0
+10.6,jour,intermédiaire,43.0,True,
+10.6,jour,_fp,0.0,False,0.0
+10.6,nuit (simulée),intermédiaire,43.0,True,
+10.6,nuit (simulée),_fp,0.0,False,0.0
+10.6,pluie (simulée),intermédiaire,43.0,True,
+10.6,pluie (simulée),_fp,0.0,False,0.0
+10.6,brouillard (simulé),intermédiaire,43.0,True,
+10.6,brouillard (simulé),_fp,0.0,False,0.0
+10.8,jour,intermédiaire,47.0,True,
+10.8,jour,_fp,0.0,False,0.0
+10.8,nuit (simulée),intermédiaire,47.0,True,
+10.8,nuit (simulée),_fp,0.0,False,0.0
+10.8,pluie (simulée),intermédiaire,47.0,True,
+10.8,pluie (simulée),_fp,0.0,False,0.0
+10.8,brouillard (simulé),intermédiaire,47.0,True,
+10.8,brouillard (simulé),_fp,0.0,False,0.0
+11.0,jour,intermédiaire,51.0,True,
+11.0,jour,_fp,0.0,False,0.0
+11.0,nuit (simulée),intermédiaire,51.0,True,
+11.0,nuit (simulée),_fp,0.0,False,0.0
+11.0,pluie (simulée),intermédiaire,51.0,True,
+11.0,pluie (simulée),_fp,0.0,False,0.0
+11.0,brouillard (simulé),intermédiaire,51.0,True,
+11.0,brouillard (simulé),_fp,0.0,False,0.0
+11.2,jour,intermédiaire,54.0,True,
+11.2,jour,_fp,0.0,False,0.0
+11.2,nuit (simulée),intermédiaire,54.0,True,
+11.2,nuit (simulée),_fp,0.0,False,0.0
+11.2,pluie (simulée),intermédiaire,54.0,True,
+11.2,pluie (simulée),_fp,0.0,False,0.0
+11.2,brouillard (simulé),intermédiaire,54.0,True,
+11.2,brouillard (simulé),_fp,0.0,False,0.0
+11.4,jour,intermédiaire,56.0,True,
+11.4,jour,_fp,0.0,False,0.0
+11.4,nuit (simulée),intermédiaire,56.0,True,
+11.4,nuit (simulée),_fp,0.0,False,0.0
+11.4,pluie (simulée),intermédiaire,56.0,True,
+11.4,pluie (simulée),_fp,0.0,False,0.0
+11.4,brouillard (simulé),intermédiaire,56.0,True,
+11.4,brouillard (simulé),_fp,0.0,False,0.0
+11.6,jour,intermédiaire,60.0,True,
+11.6,jour,_fp,0.0,False,1.0
+11.6,nuit (simulée),intermédiaire,60.0,True,
+11.6,nuit (simulée),_fp,0.0,False,0.0
+11.6,pluie (simulée),intermédiaire,60.0,True,
+11.6,pluie (simulée),_fp,0.0,False,0.0
+11.6,brouillard (simulé),intermédiaire,60.0,True,
+11.6,brouillard (simulé),_fp,0.0,False,0.0
+11.8,jour,intermédiaire,64.0,True,
+11.8,jour,_fp,0.0,False,0.0
+11.8,nuit (simulée),intermédiaire,64.0,True,
+11.8,nuit (simulée),_fp,0.0,False,0.0
+11.8,pluie (simulée),intermédiaire,64.0,True,
+11.8,pluie (simulée),_fp,0.0,False,0.0
+11.8,brouillard (simulé),intermédiaire,64.0,True,
+11.8,brouillard (simulé),_fp,0.0,False,0.0
+12.0,jour,intermédiaire,69.0,True,
+12.0,jour,_fp,0.0,False,0.0
+12.0,nuit (simulée),intermédiaire,69.0,True,
+12.0,nuit (simulée),_fp,0.0,False,0.0
+12.0,pluie (simulée),intermédiaire,69.0,True,
+12.0,pluie (simulée),_fp,0.0,False,0.0
+12.0,brouillard (simulé),intermédiaire,69.0,True,
+12.0,brouillard (simulé),_fp,0.0,False,0.0
+12.2,jour,intermédiaire,74.0,True,
+12.2,jour,_fp,0.0,False,0.0
+12.2,nuit (simulée),intermédiaire,74.0,True,
+12.2,nuit (simulée),_fp,0.0,False,0.0
+12.2,pluie (simulée),intermédiaire,74.0,True,
+12.2,pluie (simulée),_fp,0.0,False,0.0
+12.2,brouillard (simulé),intermédiaire,74.0,True,
+12.2,brouillard (simulé),_fp,0.0,False,0.0
+12.4,jour,proche,80.0,True,
+12.4,jour,_fp,0.0,False,0.0
+12.4,nuit (simulée),proche,80.0,True,
+12.4,nuit (simulée),_fp,0.0,False,1.0
+12.4,pluie (simulée),proche,80.0,True,
+12.4,pluie (simulée),_fp,0.0,False,1.0
+12.4,brouillard (simulé),proche,80.0,True,
+12.4,brouillard (simulé),_fp,0.0,False,0.0
+12.6,jour,proche,86.0,True,
+12.6,jour,_fp,0.0,False,0.0
+12.6,nuit (simulée),proche,86.0,True,
+12.6,nuit (simulée),_fp,0.0,False,0.0
+12.6,pluie (simulée),proche,86.0,True,
+12.6,pluie (simulée),_fp,0.0,False,0.0
+12.6,brouillard (simulé),proche,86.0,True,
+12.6,brouillard (simulé),_fp,0.0,False,0.0
+12.8,jour,proche,94.0,True,
+12.8,jour,_fp,0.0,False,0.0
+12.8,nuit (simulée),proche,94.0,True,
+12.8,nuit (simulée),_fp,0.0,False,0.0
+12.8,pluie (simulée),proche,94.0,True,
+12.8,pluie (simulée),_fp,0.0,False,0.0
+12.8,brouillard (simulé),proche,94.0,True,
+12.8,brouillard (simulé),_fp,0.0,False,0.0
+13.0,jour,proche,103.0,True,
+13.0,jour,_fp,0.0,False,0.0
+13.0,nuit (simulée),proche,103.0,True,
+13.0,nuit (simulée),_fp,0.0,False,0.0
+13.0,pluie (simulée),proche,103.0,True,
+13.0,pluie (simulée),_fp,0.0,False,0.0
+13.0,brouillard (simulé),proche,103.0,True,
+13.0,brouillard (simulé),_fp,0.0,False,0.0
+13.2,jour,proche,114.0,True,
+13.2,jour,éloigné,19.0,True,
+13.2,jour,_fp,0.0,False,0.0
+13.2,nuit (simulée),proche,114.0,True,
+13.2,nuit (simulée),éloigné,19.0,False,
+13.2,nuit (simulée),_fp,0.0,False,0.0
+13.2,pluie (simulée),proche,114.0,True,
+13.2,pluie (simulée),éloigné,19.0,True,
+13.2,pluie (simulée),_fp,0.0,False,0.0
+13.2,brouillard (simulé),proche,114.0,True,
+13.2,brouillard (simulé),éloigné,19.0,True,
+13.2,brouillard (simulé),_fp,0.0,False,1.0
+13.4,jour,proche,127.0,True,
+13.4,jour,éloigné,19.0,True,
+13.4,jour,_fp,0.0,False,0.0
+13.4,nuit (simulée),proche,127.0,True,
+13.4,nuit (simulée),éloigné,19.0,True,
+13.4,nuit (simulée),_fp,0.0,False,0.0
+13.4,pluie (simulée),proche,127.0,True,
+13.4,pluie (simulée),éloigné,19.0,True,
+13.4,pluie (simulée),_fp,0.0,False,0.0
+13.4,brouillard (simulé),proche,127.0,True,
+13.4,brouillard (simulé),éloigné,19.0,True,
+13.4,brouillard (simulé),_fp,0.0,False,0.0
+13.6,jour,proche,144.0,True,
+13.6,jour,éloigné,20.0,True,
+13.6,jour,_fp,0.0,False,0.0
+13.6,nuit (simulée),proche,144.0,True,
+13.6,nuit (simulée),éloigné,20.0,True,
+13.6,nuit (simulée),_fp,0.0,False,0.0
+13.6,pluie (simulée),proche,144.0,False,
+13.6,pluie (simulée),éloigné,20.0,True,
+13.6,pluie (simulée),_fp,0.0,False,0.0
+13.6,brouillard (simulé),proche,144.0,False,
+13.6,brouillard (simulé),éloigné,20.0,True,
+13.6,brouillard (simulé),_fp,0.0,False,0.0
+13.8,jour,proche,140.0,False,
+13.8,jour,éloigné,20.0,True,
+13.8,jour,_fp,0.0,False,1.0
+13.8,nuit (simulée),proche,140.0,True,
+13.8,nuit (simulée),éloigné,20.0,True,
+13.8,nuit (simulée),_fp,0.0,False,1.0
+13.8,pluie (simulée),proche,140.0,False,
+13.8,pluie (simulée),éloigné,20.0,True,
+13.8,pluie (simulée),_fp,0.0,False,0.0
+13.8,brouillard (simulé),proche,140.0,False,
+13.8,brouillard (simulé),éloigné,20.0,True,
+13.8,brouillard (simulé),_fp,0.0,False,0.0
+14.0,jour,éloigné,19.0,True,
+14.0,jour,_fp,0.0,False,0.0
+14.0,nuit (simulée),éloigné,19.0,True,
+14.0,nuit (simulée),_fp,0.0,False,0.0
+14.0,pluie (simulée),éloigné,19.0,False,
+14.0,pluie (simulée),_fp,0.0,False,0.0
+14.0,brouillard (simulé),éloigné,19.0,True,
+14.0,brouillard (simulé),_fp,0.0,False,0.0
+14.2,jour,éloigné,20.0,True,
+14.2,jour,_fp,0.0,False,0.0
+14.2,nuit (simulée),éloigné,20.0,True,
+14.2,nuit (simulée),_fp,0.0,False,0.0
+14.2,pluie (simulée),éloigné,20.0,True,
+14.2,pluie (simulée),_fp,0.0,False,0.0
+14.2,brouillard (simulé),éloigné,20.0,True,
+14.2,brouillard (simulé),_fp,0.0,False,0.0
+14.4,jour,éloigné,20.0,True,
+14.4,jour,_fp,0.0,False,0.0
+14.4,nuit (simulée),éloigné,20.0,True,
+14.4,nuit (simulée),_fp,0.0,False,0.0
+14.4,pluie (simulée),éloigné,20.0,True,
+14.4,pluie (simulée),_fp,0.0,False,0.0
+14.4,brouillard (simulé),éloigné,20.0,True,
+14.4,brouillard (simulé),_fp,0.0,False,0.0
+14.6,jour,éloigné,21.0,True,
+14.6,jour,_fp,0.0,False,0.0
+14.6,nuit (simulée),éloigné,21.0,True,
+14.6,nuit (simulée),_fp,0.0,False,0.0
+14.6,pluie (simulée),éloigné,21.0,True,
+14.6,pluie (simulée),_fp,0.0,False,0.0
+14.6,brouillard (simulé),éloigné,21.0,True,
+14.6,brouillard (simulé),_fp,0.0,False,0.0
+14.8,jour,éloigné,21.0,True,
+14.8,jour,_fp,0.0,False,0.0
+14.8,nuit (simulée),éloigné,21.0,True,
+14.8,nuit (simulée),_fp,0.0,False,0.0
+14.8,pluie (simulée),éloigné,21.0,True,
+14.8,pluie (simulée),_fp,0.0,False,0.0
+14.8,brouillard (simulé),éloigné,21.0,True,
+14.8,brouillard (simulé),_fp,0.0,False,0.0
+15.0,jour,éloigné,20.0,True,
+15.0,jour,_fp,0.0,False,0.0
+15.0,nuit (simulée),éloigné,20.0,True,
+15.0,nuit (simulée),_fp,0.0,False,0.0
+15.0,pluie (simulée),éloigné,20.0,True,
+15.0,pluie (simulée),_fp,0.0,False,0.0
+15.0,brouillard (simulé),éloigné,20.0,True,
+15.0,brouillard (simulé),_fp,0.0,False,0.0
+15.2,jour,éloigné,20.0,True,
+15.2,jour,_fp,0.0,False,0.0
+15.2,nuit (simulée),éloigné,20.0,True,
+15.2,nuit (simulée),_fp,0.0,False,0.0
+15.2,pluie (simulée),éloigné,20.0,True,
+15.2,pluie (simulée),_fp,0.0,False,0.0
+15.2,brouillard (simulé),éloigné,20.0,True,
+15.2,brouillard (simulé),_fp,0.0,False,0.0
+15.4,jour,éloigné,20.0,True,
+15.4,jour,_fp,0.0,False,0.0
+15.4,nuit (simulée),éloigné,20.0,True,
+15.4,nuit (simulée),_fp,0.0,False,0.0
+15.4,pluie (simulée),éloigné,20.0,True,
+15.4,pluie (simulée),_fp,0.0,False,0.0
+15.4,brouillard (simulé),éloigné,20.0,True,
+15.4,brouillard (simulé),_fp,0.0,False,0.0
+15.6,jour,éloigné,21.0,True,
+15.6,jour,_fp,0.0,False,0.0
+15.6,nuit (simulée),éloigné,21.0,True,
+15.6,nuit (simulée),_fp,0.0,False,0.0
+15.6,pluie (simulée),éloigné,21.0,True,
+15.6,pluie (simulée),_fp,0.0,False,0.0
+15.6,brouillard (simulé),éloigné,21.0,True,
+15.6,brouillard (simulé),_fp,0.0,False,0.0
+15.8,jour,éloigné,21.0,True,
+15.8,jour,_fp,0.0,False,0.0
+15.8,nuit (simulée),éloigné,21.0,True,
+15.8,nuit (simulée),_fp,0.0,False,0.0
+15.8,pluie (simulée),éloigné,21.0,True,
+15.8,pluie (simulée),_fp,0.0,False,0.0
+15.8,brouillard (simulé),éloigné,21.0,True,
+15.8,brouillard (simulé),_fp,0.0,False,0.0
+16.0,jour,éloigné,22.0,True,
+16.0,jour,_fp,0.0,False,0.0
+16.0,nuit (simulée),éloigné,22.0,True,
+16.0,nuit (simulée),_fp,0.0,False,0.0
+16.0,pluie (simulée),éloigné,22.0,True,
+16.0,pluie (simulée),_fp,0.0,False,0.0
+16.0,brouillard (simulé),éloigné,22.0,True,
+16.0,brouillard (simulé),_fp,0.0,False,0.0
+16.2,jour,éloigné,23.0,True,
+16.2,jour,_fp,0.0,False,0.0
+16.2,nuit (simulée),éloigné,23.0,True,
+16.2,nuit (simulée),_fp,0.0,False,0.0
+16.2,pluie (simulée),éloigné,23.0,True,
+16.2,pluie (simulée),_fp,0.0,False,0.0
+16.2,brouillard (simulé),éloigné,23.0,True,
+16.2,brouillard (simulé),_fp,0.0,False,0.0
+16.4,jour,éloigné,26.0,True,
+16.4,jour,_fp,0.0,False,0.0
+16.4,nuit (simulée),éloigné,26.0,True,
+16.4,nuit (simulée),_fp,0.0,False,0.0
+16.4,pluie (simulée),éloigné,26.0,True,
+16.4,pluie (simulée),_fp,0.0,False,0.0
+16.4,brouillard (simulé),éloigné,26.0,True,
+16.4,brouillard (simulé),_fp,0.0,False,0.0
+16.6,jour,éloigné,28.0,True,
+16.6,jour,_fp,0.0,False,0.0
+16.6,nuit (simulée),éloigné,28.0,True,
+16.6,nuit (simulée),_fp,0.0,False,0.0
+16.6,pluie (simulée),éloigné,28.0,True,
+16.6,pluie (simulée),_fp,0.0,False,0.0
+16.6,brouillard (simulé),éloigné,28.0,True,
+16.6,brouillard (simulé),_fp,0.0,False,0.0
+16.8,jour,éloigné,31.0,True,
+16.8,jour,_fp,0.0,False,0.0
+16.8,nuit (simulée),éloigné,31.0,True,
+16.8,nuit (simulée),_fp,0.0,False,0.0
+16.8,pluie (simulée),éloigné,31.0,True,
+16.8,pluie (simulée),_fp,0.0,False,0.0
+16.8,brouillard (simulé),éloigné,31.0,True,
+16.8,brouillard (simulé),_fp,0.0,False,1.0
+17.0,jour,éloigné,32.0,True,
+17.0,jour,_fp,0.0,False,0.0
+17.0,nuit (simulée),éloigné,32.0,True,
+17.0,nuit (simulée),_fp,0.0,False,0.0
+17.0,pluie (simulée),éloigné,32.0,True,
+17.0,pluie (simulée),_fp,0.0,False,0.0
+17.0,brouillard (simulé),éloigné,32.0,True,
+17.0,brouillard (simulé),_fp,0.0,False,0.0
+17.2,jour,éloigné,33.0,True,
+17.2,jour,_fp,0.0,False,0.0
+17.2,nuit (simulée),éloigné,33.0,True,
+17.2,nuit (simulée),_fp,0.0,False,0.0
+17.2,pluie (simulée),éloigné,33.0,True,
+17.2,pluie (simulée),_fp,0.0,False,0.0
+17.2,brouillard (simulé),éloigné,33.0,True,
+17.2,brouillard (simulé),_fp,0.0,False,0.0
+17.4,jour,éloigné,34.0,True,
+17.4,jour,_fp,0.0,False,0.0
+17.4,nuit (simulée),éloigné,34.0,True,
+17.4,nuit (simulée),_fp,0.0,False,0.0
+17.4,pluie (simulée),éloigné,34.0,True,
+17.4,pluie (simulée),_fp,0.0,False,0.0
+17.4,brouillard (simulé),éloigné,34.0,True,
+17.4,brouillard (simulé),_fp,0.0,False,0.0
+17.6,jour,éloigné,36.0,True,
+17.6,jour,_fp,0.0,False,0.0
+17.6,nuit (simulée),éloigné,36.0,True,
+17.6,nuit (simulée),_fp,0.0,False,0.0
+17.6,pluie (simulée),éloigné,36.0,True,
+17.6,pluie (simulée),_fp,0.0,False,0.0
+17.6,brouillard (simulé),éloigné,36.0,True,
+17.6,brouillard (simulé),_fp,0.0,False,0.0
+17.8,jour,éloigné,37.0,False,
+17.8,jour,_fp,0.0,False,1.0
+17.8,nuit (simulée),éloigné,37.0,False,
+17.8,nuit (simulée),_fp,0.0,False,1.0
+17.8,pluie (simulée),éloigné,37.0,False,
+17.8,pluie (simulée),_fp,0.0,False,1.0
+17.8,brouillard (simulé),éloigné,37.0,False,
+17.8,brouillard (simulé),_fp,0.0,False,1.0
+18.0,jour,intermédiaire,39.0,True,
+18.0,jour,_fp,0.0,False,0.0
+18.0,nuit (simulée),intermédiaire,39.0,True,
+18.0,nuit (simulée),_fp,0.0,False,0.0
+18.0,pluie (simulée),intermédiaire,39.0,True,
+18.0,pluie (simulée),_fp,0.0,False,0.0
+18.0,brouillard (simulé),intermédiaire,39.0,True,
+18.0,brouillard (simulé),_fp,0.0,False,0.0
+18.2,jour,intermédiaire,40.0,True,
+18.2,jour,_fp,0.0,False,0.0
+18.2,nuit (simulée),intermédiaire,40.0,True,
+18.2,nuit (simulée),_fp,0.0,False,0.0
+18.2,pluie (simulée),intermédiaire,40.0,True,
+18.2,pluie (simulée),_fp,0.0,False,0.0
+18.2,brouillard (simulé),intermédiaire,40.0,True,
+18.2,brouillard (simulé),_fp,0.0,False,1.0
+18.4,jour,intermédiaire,42.0,True,
+18.4,jour,_fp,0.0,False,1.0
+18.4,nuit (simulée),intermédiaire,42.0,True,
+18.4,nuit (simulée),_fp,0.0,False,0.0
+18.4,pluie (simulée),intermédiaire,42.0,True,
+18.4,pluie (simulée),_fp,0.0,False,0.0
+18.4,brouillard (simulé),intermédiaire,42.0,True,
+18.4,brouillard (simulé),_fp,0.0,False,1.0
+18.6,jour,intermédiaire,44.0,True,
+18.6,jour,_fp,0.0,False,1.0
+18.6,nuit (simulée),intermédiaire,44.0,True,
+18.6,nuit (simulée),_fp,0.0,False,0.0
+18.6,pluie (simulée),intermédiaire,44.0,True,
+18.6,pluie (simulée),_fp,0.0,False,0.0
+18.6,brouillard (simulé),intermédiaire,44.0,True,
+18.6,brouillard (simulé),_fp,0.0,False,1.0
+18.8,jour,intermédiaire,45.0,True,
+18.8,jour,_fp,0.0,False,0.0
+18.8,nuit (simulée),intermédiaire,45.0,True,
+18.8,nuit (simulée),_fp,0.0,False,0.0
+18.8,pluie (simulée),intermédiaire,45.0,True,
+18.8,pluie (simulée),_fp,0.0,False,0.0
+18.8,brouillard (simulé),intermédiaire,45.0,True,
+18.8,brouillard (simulé),_fp,0.0,False,0.0
+19.0,jour,intermédiaire,47.0,True,
+19.0,jour,_fp,0.0,False,1.0
+19.0,nuit (simulée),intermédiaire,47.0,True,
+19.0,nuit (simulée),_fp,0.0,False,0.0
+19.0,pluie (simulée),intermédiaire,47.0,True,
+19.0,pluie (simulée),_fp,0.0,False,1.0
+19.0,brouillard (simulé),intermédiaire,47.0,True,
+19.0,brouillard (simulé),_fp,0.0,False,1.0
+19.2,jour,intermédiaire,50.0,True,
+19.2,jour,_fp,0.0,False,1.0
+19.2,nuit (simulée),intermédiaire,50.0,True,
+19.2,nuit (simulée),_fp,0.0,False,0.0
+19.2,pluie (simulée),intermédiaire,50.0,True,
+19.2,pluie (simulée),_fp,0.0,False,1.0
+19.2,brouillard (simulé),intermédiaire,50.0,True,
+19.2,brouillard (simulé),_fp,0.0,False,1.0
+19.4,jour,intermédiaire,52.0,True,
+19.4,jour,_fp,0.0,False,0.0
+19.4,nuit (simulée),intermédiaire,52.0,True,
+19.4,nuit (simulée),_fp,0.0,False,0.0
+19.4,pluie (simulée),intermédiaire,52.0,True,
+19.4,pluie (simulée),_fp,0.0,False,0.0
+19.4,brouillard (simulé),intermédiaire,52.0,True,
+19.4,brouillard (simulé),_fp,0.0,False,1.0
+19.6,jour,intermédiaire,54.0,True,
+19.6,jour,_fp,0.0,False,1.0
+19.6,nuit (simulée),intermédiaire,54.0,True,
+19.6,nuit (simulée),_fp,0.0,False,1.0
+19.6,pluie (simulée),intermédiaire,54.0,True,
+19.6,pluie (simulée),_fp,0.0,False,1.0
+19.6,brouillard (simulé),intermédiaire,54.0,True,
+19.6,brouillard (simulé),_fp,0.0,False,1.0
+19.8,jour,intermédiaire,57.0,True,
+19.8,jour,_fp,0.0,False,0.0
+19.8,nuit (simulée),intermédiaire,57.0,True,
+19.8,nuit (simulée),_fp,0.0,False,0.0
+19.8,pluie (simulée),intermédiaire,57.0,True,
+19.8,pluie (simulée),_fp,0.0,False,0.0
+19.8,brouillard (simulé),intermédiaire,57.0,True,
+19.8,brouillard (simulé),_fp,0.0,False,1.0
+20.0,jour,intermédiaire,59.0,True,
+20.0,jour,_fp,0.0,False,0.0
+20.0,nuit (simulée),intermédiaire,59.0,True,
+20.0,nuit (simulée),_fp,0.0,False,0.0
+20.0,pluie (simulée),intermédiaire,59.0,True,
+20.0,pluie (simulée),_fp,0.0,False,0.0
+20.0,brouillard (simulé),intermédiaire,59.0,True,
+20.0,brouillard (simulé),_fp,0.0,False,0.0
+20.2,jour,intermédiaire,63.0,True,
+20.2,jour,_fp,0.0,False,0.0
+20.2,nuit (simulée),intermédiaire,63.0,True,
+20.2,nuit (simulée),_fp,0.0,False,0.0
+20.2,pluie (simulée),intermédiaire,63.0,True,
+20.2,pluie (simulée),_fp,0.0,False,0.0
+20.2,brouillard (simulé),intermédiaire,63.0,True,
+20.2,brouillard (simulé),_fp,0.0,False,0.0
+20.4,jour,intermédiaire,67.0,True,
+20.4,jour,_fp,0.0,False,0.0
+20.4,nuit (simulée),intermédiaire,67.0,True,
+20.4,nuit (simulée),_fp,0.0,False,0.0
+20.4,pluie (simulée),intermédiaire,67.0,True,
+20.4,pluie (simulée),_fp,0.0,False,0.0
+20.4,brouillard (simulé),intermédiaire,67.0,True,
+20.4,brouillard (simulé),_fp,0.0,False,0.0
+20.6,jour,intermédiaire,71.0,True,
+20.6,jour,_fp,0.0,False,0.0
+20.6,nuit (simulée),intermédiaire,71.0,True,
+20.6,nuit (simulée),_fp,0.0,False,0.0
+20.6,pluie (simulée),intermédiaire,71.0,True,
+20.6,pluie (simulée),_fp,0.0,False,1.0
+20.6,brouillard (simulé),intermédiaire,71.0,True,
+20.6,brouillard (simulé),_fp,0.0,False,0.0
+20.8,jour,proche,75.0,True,
+20.8,jour,_fp,0.0,False,0.0
+20.8,nuit (simulée),proche,75.0,True,
+20.8,nuit (simulée),_fp,0.0,False,0.0
+20.8,pluie (simulée),proche,75.0,True,
+20.8,pluie (simulée),_fp,0.0,False,0.0
+20.8,brouillard (simulé),proche,75.0,True,
+20.8,brouillard (simulé),_fp,0.0,False,0.0
+21.0,jour,éloigné,24.0,False,
+21.0,jour,_fp,0.0,False,0.0
+21.0,nuit (simulée),éloigné,24.0,False,
+21.0,nuit (simulée),_fp,0.0,False,0.0
+21.0,pluie (simulée),éloigné,24.0,False,
+21.0,pluie (simulée),_fp,0.0,False,0.0
+21.0,brouillard (simulé),éloigné,24.0,False,
+21.0,brouillard (simulé),_fp,0.0,False,0.0
+21.2,jour,_fp,0.0,False,0.0
+21.2,nuit (simulée),_fp,0.0,False,0.0
+21.2,pluie (simulée),_fp,0.0,False,0.0
+21.2,brouillard (simulé),_fp,0.0,False,0.0
+21.4,jour,_fp,0.0,False,0.0
+21.4,nuit (simulée),_fp,0.0,False,0.0
+21.4,pluie (simulée),_fp,0.0,False,0.0
+21.4,brouillard (simulé),_fp,0.0,False,0.0
+21.6,jour,_fp,0.0,False,1.0
+21.6,nuit (simulée),_fp,0.0,False,0.0
+21.6,pluie (simulée),_fp,0.0,False,0.0
+21.6,brouillard (simulé),_fp,0.0,False,1.0
+21.8,jour,_fp,0.0,False,0.0
+21.8,nuit (simulée),_fp,0.0,False,0.0
+21.8,pluie (simulée),_fp,0.0,False,0.0
+21.8,brouillard (simulé),_fp,0.0,False,0.0
+22.0,jour,_fp,0.0,False,0.0
+22.0,nuit (simulée),_fp,0.0,False,0.0
+22.0,pluie (simulée),_fp,0.0,False,0.0
+22.0,brouillard (simulé),_fp,0.0,False,0.0
+22.2,jour,_fp,0.0,False,1.0
+22.2,nuit (simulée),_fp,0.0,False,0.0
+22.2,pluie (simulée),_fp,0.0,False,0.0
+22.2,brouillard (simulé),_fp,0.0,False,0.0
+22.4,jour,_fp,0.0,False,2.0
+22.4,nuit (simulée),_fp,0.0,False,1.0
+22.4,pluie (simulée),_fp,0.0,False,2.0
+22.4,brouillard (simulé),_fp,0.0,False,1.0
+22.6,jour,_fp,0.0,False,2.0
+22.6,nuit (simulée),_fp,0.0,False,0.0
+22.6,pluie (simulée),_fp,0.0,False,1.0
+22.6,brouillard (simulé),_fp,0.0,False,1.0
+22.8,jour,_fp,0.0,False,2.0
+22.8,nuit (simulée),_fp,0.0,False,0.0
+22.8,pluie (simulée),_fp,0.0,False,0.0
+22.8,brouillard (simulé),_fp,0.0,False,2.0
+23.0,jour,_fp,0.0,False,1.0
+23.0,nuit (simulée),_fp,0.0,False,0.0
+23.0,pluie (simulée),_fp,0.0,False,0.0
+23.0,brouillard (simulé),_fp,0.0,False,1.0
+23.2,jour,_fp,0.0,False,0.0
+23.2,nuit (simulée),_fp,0.0,False,0.0
+23.2,pluie (simulée),_fp,0.0,False,0.0
+23.2,brouillard (simulé),_fp,0.0,False,2.0
+23.4,jour,_fp,0.0,False,1.0
+23.4,nuit (simulée),_fp,0.0,False,0.0
+23.4,pluie (simulée),_fp,0.0,False,0.0
+23.4,brouillard (simulé),_fp,0.0,False,1.0
+23.6,jour,_fp,0.0,False,2.0
+23.6,nuit (simulée),_fp,0.0,False,0.0
+23.6,pluie (simulée),_fp,0.0,False,0.0
+23.6,brouillard (simulé),_fp,0.0,False,2.0
+23.8,jour,_fp,0.0,False,2.0
+23.8,nuit (simulée),_fp,0.0,False,0.0
+23.8,pluie (simulée),_fp,0.0,False,2.0
+23.8,brouillard (simulé),_fp,0.0,False,1.0
+24.0,jour,_fp,0.0,False,2.0
+24.0,nuit (simulée),_fp,0.0,False,0.0
+24.0,pluie (simulée),_fp,0.0,False,0.0
+24.0,brouillard (simulé),_fp,0.0,False,2.0
+24.2,jour,_fp,0.0,False,2.0
+24.2,nuit (simulée),_fp,0.0,False,0.0
+24.2,pluie (simulée),_fp,0.0,False,0.0
+24.2,brouillard (simulé),_fp,0.0,False,0.0
+24.4,jour,_fp,0.0,False,1.0
+24.4,nuit (simulée),_fp,0.0,False,0.0
+24.4,pluie (simulée),_fp,0.0,False,0.0
+24.4,brouillard (simulé),_fp,0.0,False,1.0
+24.6,jour,_fp,0.0,False,1.0
+24.6,nuit (simulée),_fp,0.0,False,0.0
+24.6,pluie (simulée),_fp,0.0,False,0.0
+24.6,brouillard (simulé),_fp,0.0,False,1.0
+24.8,jour,_fp,0.0,False,1.0
+24.8,nuit (simulée),_fp,0.0,False,0.0
+24.8,pluie (simulée),_fp,0.0,False,0.0
+24.8,brouillard (simulé),_fp,0.0,False,1.0
+25.0,jour,_fp,0.0,False,1.0
+25.0,nuit (simulée),_fp,0.0,False,0.0
+25.0,pluie (simulée),_fp,0.0,False,1.0
+25.0,brouillard (simulé),_fp,0.0,False,1.0
+25.2,jour,_fp,0.0,False,1.0
+25.2,nuit (simulée),_fp,0.0,False,0.0
+25.2,pluie (simulée),_fp,0.0,False,0.0
+25.2,brouillard (simulé),_fp,0.0,False,1.0
+25.4,jour,_fp,0.0,False,0.0
+25.4,nuit (simulée),_fp,0.0,False,0.0
+25.4,pluie (simulée),_fp,0.0,False,0.0
+25.4,brouillard (simulé),_fp,0.0,False,1.0
+25.6,jour,_fp,0.0,False,1.0
+25.6,nuit (simulée),_fp,0.0,False,0.0
+25.6,pluie (simulée),_fp,0.0,False,1.0
+25.6,brouillard (simulé),_fp,0.0,False,1.0
+25.8,jour,_fp,0.0,False,1.0
+25.8,nuit (simulée),_fp,0.0,False,0.0
+25.8,pluie (simulée),_fp,0.0,False,2.0
+25.8,brouillard (simulé),_fp,0.0,False,1.0
+26.0,jour,_fp,0.0,False,0.0
+26.0,nuit (simulée),_fp,0.0,False,0.0
+26.0,pluie (simulée),_fp,0.0,False,0.0
+26.0,brouillard (simulé),_fp,0.0,False,0.0
+26.2,jour,_fp,0.0,False,1.0
+26.2,nuit (simulée),_fp,0.0,False,0.0
+26.2,pluie (simulée),_fp,0.0,False,1.0
+26.2,brouillard (simulé),_fp,0.0,False,1.0
+26.4,jour,_fp,0.0,False,2.0
+26.4,nuit (simulée),_fp,0.0,False,0.0
+26.4,pluie (simulée),_fp,0.0,False,1.0
+26.4,brouillard (simulé),_fp,0.0,False,1.0
+26.6,jour,_fp,0.0,False,2.0
+26.6,nuit (simulée),_fp,0.0,False,0.0
+26.6,pluie (simulée),_fp,0.0,False,2.0
+26.6,brouillard (simulé),_fp,0.0,False,2.0
+26.8,jour,_fp,0.0,False,2.0
+26.8,nuit (simulée),_fp,0.0,False,1.0
+26.8,pluie (simulée),_fp,0.0,False,2.0
+26.8,brouillard (simulé),_fp,0.0,False,2.0
+27.0,jour,_fp,0.0,False,2.0
+27.0,nuit (simulée),_fp,0.0,False,1.0
+27.0,pluie (simulée),_fp,0.0,False,1.0
+27.0,brouillard (simulé),_fp,0.0,False,2.0
+27.2,jour,_fp,0.0,False,2.0
+27.2,nuit (simulée),_fp,0.0,False,0.0
+27.2,pluie (simulée),_fp,0.0,False,2.0
+27.2,brouillard (simulé),_fp,0.0,False,2.0
+27.4,jour,_fp,0.0,False,2.0
+27.4,nuit (simulée),_fp,0.0,False,0.0
+27.4,pluie (simulée),_fp,0.0,False,2.0
+27.4,brouillard (simulé),_fp,0.0,False,2.0
+27.6,jour,_fp,0.0,False,2.0
+27.6,nuit (simulée),_fp,0.0,False,0.0
+27.6,pluie (simulée),_fp,0.0,False,2.0
+27.6,brouillard (simulé),_fp,0.0,False,2.0
+27.8,jour,_fp,0.0,False,2.0
+27.8,nuit (simulée),_fp,0.0,False,0.0
+27.8,pluie (simulée),_fp,0.0,False,2.0
+27.8,brouillard (simulé),_fp,0.0,False,2.0
+28.0,jour,_fp,0.0,False,2.0
+28.0,nuit (simulée),_fp,0.0,False,0.0
+28.0,pluie (simulée),_fp,0.0,False,1.0
+28.0,brouillard (simulé),_fp,0.0,False,2.0
+28.2,jour,_fp,0.0,False,1.0
+28.2,nuit (simulée),_fp,0.0,False,0.0
+28.2,pluie (simulée),_fp,0.0,False,1.0
+28.2,brouillard (simulé),_fp,0.0,False,1.0
+28.4,jour,_fp,0.0,False,2.0
+28.4,nuit (simulée),_fp,0.0,False,0.0
+28.4,pluie (simulée),_fp,0.0,False,1.0
+28.4,brouillard (simulé),_fp,0.0,False,2.0
+28.6,jour,_fp,0.0,False,1.0
+28.6,nuit (simulée),_fp,0.0,False,0.0
+28.6,pluie (simulée),_fp,0.0,False,2.0
+28.6,brouillard (simulé),_fp,0.0,False,1.0
+28.8,jour,_fp,0.0,False,1.0
+28.8,nuit (simulée),_fp,0.0,False,0.0
+28.8,pluie (simulée),_fp,0.0,False,1.0
+28.8,brouillard (simulé),_fp,0.0,False,1.0
+29.0,jour,_fp,0.0,False,2.0
+29.0,nuit (simulée),_fp,0.0,False,0.0
+29.0,pluie (simulée),_fp,0.0,False,1.0
+29.0,brouillard (simulé),_fp,0.0,False,2.0
+29.2,jour,éloigné,15.0,True,
+29.2,jour,_fp,0.0,False,1.0
+29.2,nuit (simulée),éloigné,15.0,False,
+29.2,nuit (simulée),_fp,0.0,False,0.0
+29.2,pluie (simulée),éloigné,15.0,True,
+29.2,pluie (simulée),_fp,0.0,False,1.0
+29.2,brouillard (simulé),éloigné,15.0,True,
+29.2,brouillard (simulé),_fp,0.0,False,1.0
+29.4,jour,éloigné,15.0,True,
+29.4,jour,_fp,0.0,False,0.0
+29.4,nuit (simulée),éloigné,15.0,False,
+29.4,nuit (simulée),_fp,0.0,False,0.0
+29.4,pluie (simulée),éloigné,15.0,False,
+29.4,pluie (simulée),_fp,0.0,False,0.0
+29.4,brouillard (simulé),éloigné,15.0,True,
+29.4,brouillard (simulé),_fp,0.0,False,0.0
+29.6,jour,éloigné,15.0,True,
+29.6,jour,_fp,0.0,False,0.0
+29.6,nuit (simulée),éloigné,15.0,False,
+29.6,nuit (simulée),_fp,0.0,False,0.0
+29.6,pluie (simulée),éloigné,15.0,True,
+29.6,pluie (simulée),_fp,0.0,False,0.0
+29.6,brouillard (simulé),éloigné,15.0,True,
+29.6,brouillard (simulé),_fp,0.0,False,0.0
+29.8,jour,éloigné,15.0,True,
+29.8,jour,_fp,0.0,False,1.0
+29.8,nuit (simulée),éloigné,15.0,False,
+29.8,nuit (simulée),_fp,0.0,False,0.0
+29.8,pluie (simulée),éloigné,15.0,True,
+29.8,pluie (simulée),_fp,0.0,False,0.0
+29.8,brouillard (simulé),éloigné,15.0,True,
+29.8,brouillard (simulé),_fp,0.0,False,1.0
+30.0,jour,_fp,0.0,False,2.0
+30.0,nuit (simulée),_fp,0.0,False,0.0
+30.0,pluie (simulée),_fp,0.0,False,2.0
+30.0,brouillard (simulé),_fp,0.0,False,2.0
+30.2,jour,éloigné,16.0,True,
+30.2,jour,_fp,0.0,False,1.0
+30.2,nuit (simulée),éloigné,16.0,False,
+30.2,nuit (simulée),_fp,0.0,False,0.0
+30.2,pluie (simulée),éloigné,16.0,True,
+30.2,pluie (simulée),_fp,0.0,False,1.0
+30.2,brouillard (simulé),éloigné,16.0,True,
+30.2,brouillard (simulé),_fp,0.0,False,1.0
+30.4,jour,_fp,0.0,False,2.0
+30.4,nuit (simulée),_fp,0.0,False,0.0
+30.4,pluie (simulée),_fp,0.0,False,2.0
+30.4,brouillard (simulé),_fp,0.0,False,2.0
+30.6,jour,éloigné,16.0,True,
+30.6,jour,_fp,0.0,False,1.0
+30.6,nuit (simulée),éloigné,16.0,False,
+30.6,nuit (simulée),_fp,0.0,False,0.0
+30.6,pluie (simulée),éloigné,16.0,True,
+30.6,pluie (simulée),_fp,0.0,False,1.0
+30.6,brouillard (simulé),éloigné,16.0,True,
+30.6,brouillard (simulé),_fp,0.0,False,1.0
+30.8,jour,_fp,0.0,False,2.0
+30.8,nuit (simulée),_fp,0.0,False,0.0
+30.8,pluie (simulée),_fp,0.0,False,2.0
+30.8,brouillard (simulé),_fp,0.0,False,2.0
+31.0,jour,_fp,0.0,False,2.0
+31.0,nuit (simulée),_fp,0.0,False,0.0
+31.0,pluie (simulée),_fp,0.0,False,2.0
+31.0,brouillard (simulé),_fp,0.0,False,2.0
+31.2,jour,éloigné,17.0,False,
+31.2,jour,éloigné,15.0,True,
+31.2,jour,_fp,0.0,False,2.0
+31.2,nuit (simulée),éloigné,17.0,False,
+31.2,nuit (simulée),éloigné,15.0,False,
+31.2,nuit (simulée),_fp,0.0,False,0.0
+31.2,pluie (simulée),éloigné,17.0,True,
+31.2,pluie (simulée),éloigné,15.0,True,
+31.2,pluie (simulée),_fp,0.0,False,0.0
+31.2,brouillard (simulé),éloigné,17.0,True,
+31.2,brouillard (simulé),éloigné,15.0,True,
+31.2,brouillard (simulé),_fp,0.0,False,0.0
+31.4,jour,éloigné,16.0,True,
+31.4,jour,éloigné,15.0,True,
+31.4,jour,_fp,0.0,False,1.0
+31.4,nuit (simulée),éloigné,16.0,False,
+31.4,nuit (simulée),éloigné,15.0,False,
+31.4,nuit (simulée),_fp,0.0,False,0.0
+31.4,pluie (simulée),éloigné,16.0,True,
+31.4,pluie (simulée),éloigné,15.0,True,
+31.4,pluie (simulée),_fp,0.0,False,0.0
+31.4,brouillard (simulé),éloigné,16.0,True,
+31.4,brouillard (simulé),éloigné,15.0,True,
+31.4,brouillard (simulé),_fp,0.0,False,0.0
+31.6,jour,éloigné,17.0,True,
+31.6,jour,_fp,0.0,False,1.0
+31.6,nuit (simulée),éloigné,17.0,False,
+31.6,nuit (simulée),_fp,0.0,False,0.0
+31.6,pluie (simulée),éloigné,17.0,True,
+31.6,pluie (simulée),_fp,0.0,False,1.0
+31.6,brouillard (simulé),éloigné,17.0,True,
+31.6,brouillard (simulé),_fp,0.0,False,1.0
+31.8,jour,éloigné,18.0,True,
+31.8,jour,_fp,0.0,False,2.0
+31.8,nuit (simulée),éloigné,18.0,False,
+31.8,nuit (simulée),_fp,0.0,False,0.0
+31.8,pluie (simulée),éloigné,18.0,True,
+31.8,pluie (simulée),_fp,0.0,False,0.0
+31.8,brouillard (simulé),éloigné,18.0,True,
+31.8,brouillard (simulé),_fp,0.0,False,2.0
+32.0,jour,éloigné,20.0,True,
+32.0,jour,_fp,0.0,False,1.0
+32.0,nuit (simulée),éloigné,20.0,False,
+32.0,nuit (simulée),_fp,0.0,False,0.0
+32.0,pluie (simulée),éloigné,20.0,True,
+32.0,pluie (simulée),_fp,0.0,False,0.0
+32.0,brouillard (simulé),éloigné,20.0,True,
+32.0,brouillard (simulé),_fp,0.0,False,0.0
+32.2,jour,éloigné,20.0,True,
+32.2,jour,_fp,0.0,False,0.0
+32.2,nuit (simulée),éloigné,20.0,False,
+32.2,nuit (simulée),_fp,0.0,False,0.0
+32.2,pluie (simulée),éloigné,20.0,True,
+32.2,pluie (simulée),_fp,0.0,False,0.0
+32.2,brouillard (simulé),éloigné,20.0,True,
+32.2,brouillard (simulé),_fp,0.0,False,0.0
+32.4,jour,éloigné,20.0,True,
+32.4,jour,éloigné,15.0,True,
+32.4,jour,_fp,0.0,False,1.0
+32.4,nuit (simulée),éloigné,20.0,False,
+32.4,nuit (simulée),éloigné,15.0,False,
+32.4,nuit (simulée),_fp,0.0,False,0.0
+32.4,pluie (simulée),éloigné,20.0,True,
+32.4,pluie (simulée),éloigné,15.0,False,
+32.4,pluie (simulée),_fp,0.0,False,0.0
+32.4,brouillard (simulé),éloigné,20.0,True,
+32.4,brouillard (simulé),éloigné,15.0,True,
+32.4,brouillard (simulé),_fp,0.0,False,0.0
+32.6,jour,éloigné,21.0,True,
+32.6,jour,éloigné,15.0,True,
+32.6,jour,_fp,0.0,False,0.0
+32.6,nuit (simulée),éloigné,21.0,False,
+32.6,nuit (simulée),éloigné,15.0,False,
+32.6,nuit (simulée),_fp,0.0,False,0.0
+32.6,pluie (simulée),éloigné,21.0,True,
+32.6,pluie (simulée),éloigné,15.0,True,
+32.6,pluie (simulée),_fp,0.0,False,0.0
+32.6,brouillard (simulé),éloigné,21.0,True,
+32.6,brouillard (simulé),éloigné,15.0,True,
+32.6,brouillard (simulé),_fp,0.0,False,0.0
+32.8,jour,éloigné,21.0,True,
+32.8,jour,éloigné,15.0,True,
+32.8,jour,_fp,0.0,False,0.0
+32.8,nuit (simulée),éloigné,21.0,False,
+32.8,nuit (simulée),éloigné,15.0,False,
+32.8,nuit (simulée),_fp,0.0,False,0.0
+32.8,pluie (simulée),éloigné,21.0,True,
+32.8,pluie (simulée),éloigné,15.0,True,
+32.8,pluie (simulée),_fp,0.0,False,0.0
+32.8,brouillard (simulé),éloigné,21.0,True,
+32.8,brouillard (simulé),éloigné,15.0,True,
+32.8,brouillard (simulé),_fp,0.0,False,0.0
+33.0,jour,éloigné,21.0,True,
+33.0,jour,éloigné,15.0,True,
+33.0,jour,_fp,0.0,False,0.0
+33.0,nuit (simulée),éloigné,21.0,False,
+33.0,nuit (simulée),éloigné,15.0,False,
+33.0,nuit (simulée),_fp,0.0,False,0.0
+33.0,pluie (simulée),éloigné,21.0,True,
+33.0,pluie (simulée),éloigné,15.0,True,
+33.0,pluie (simulée),_fp,0.0,False,0.0
+33.0,brouillard (simulé),éloigné,21.0,True,
+33.0,brouillard (simulé),éloigné,15.0,True,
+33.0,brouillard (simulé),_fp,0.0,False,0.0
+33.2,jour,éloigné,23.0,True,
+33.2,jour,éloigné,15.0,True,
+33.2,jour,_fp,0.0,False,1.0
+33.2,nuit (simulée),éloigné,23.0,False,
+33.2,nuit (simulée),éloigné,15.0,False,
+33.2,nuit (simulée),_fp,0.0,False,0.0
+33.2,pluie (simulée),éloigné,23.0,True,
+33.2,pluie (simulée),éloigné,15.0,False,
+33.2,pluie (simulée),_fp,0.0,False,0.0
+33.2,brouillard (simulé),éloigné,23.0,True,
+33.2,brouillard (simulé),éloigné,15.0,False,
+33.2,brouillard (simulé),_fp,0.0,False,0.0
+33.4,jour,éloigné,23.0,True,
+33.4,jour,_fp,0.0,False,1.0
+33.4,nuit (simulée),éloigné,23.0,False,
+33.4,nuit (simulée),_fp,0.0,False,0.0
+33.4,pluie (simulée),éloigné,23.0,True,
+33.4,pluie (simulée),_fp,0.0,False,1.0
+33.4,brouillard (simulé),éloigné,23.0,True,
+33.4,brouillard (simulé),_fp,0.0,False,1.0
+33.6,jour,éloigné,23.0,True,
+33.6,jour,éloigné,15.0,True,
+33.6,jour,_fp,0.0,False,0.0
+33.6,nuit (simulée),éloigné,23.0,False,
+33.6,nuit (simulée),éloigné,15.0,False,
+33.6,nuit (simulée),_fp,0.0,False,0.0
+33.6,pluie (simulée),éloigné,23.0,True,
+33.6,pluie (simulée),éloigné,15.0,True,
+33.6,pluie (simulée),_fp,0.0,False,1.0
+33.6,brouillard (simulé),éloigné,23.0,True,
+33.6,brouillard (simulé),éloigné,15.0,True,
+33.6,brouillard (simulé),_fp,0.0,False,0.0
+33.8,jour,éloigné,23.0,True,
+33.8,jour,_fp,0.0,False,1.0
+33.8,nuit (simulée),éloigné,23.0,False,
+33.8,nuit (simulée),_fp,0.0,False,0.0
+33.8,pluie (simulée),éloigné,23.0,True,
+33.8,pluie (simulée),_fp,0.0,False,0.0
+33.8,brouillard (simulé),éloigné,23.0,True,
+33.8,brouillard (simulé),_fp,0.0,False,1.0
+34.0,jour,éloigné,23.0,True,
+34.0,jour,_fp,0.0,False,0.0
+34.0,nuit (simulée),éloigné,23.0,False,
+34.0,nuit (simulée),_fp,0.0,False,0.0
+34.0,pluie (simulée),éloigné,23.0,True,
+34.0,pluie (simulée),_fp,0.0,False,0.0
+34.0,brouillard (simulé),éloigné,23.0,True,
+34.0,brouillard (simulé),_fp,0.0,False,0.0
+34.2,jour,éloigné,24.0,True,
+34.2,jour,_fp,0.0,False,0.0
+34.2,nuit (simulée),éloigné,24.0,False,
+34.2,nuit (simulée),_fp,0.0,False,0.0
+34.2,pluie (simulée),éloigné,24.0,True,
+34.2,pluie (simulée),_fp,0.0,False,0.0
+34.2,brouillard (simulé),éloigné,24.0,True,
+34.2,brouillard (simulé),_fp,0.0,False,0.0
+34.4,jour,éloigné,24.0,True,
+34.4,jour,_fp,0.0,False,0.0
+34.4,nuit (simulée),éloigné,24.0,False,
+34.4,nuit (simulée),_fp,0.0,False,0.0
+34.4,pluie (simulée),éloigné,24.0,True,
+34.4,pluie (simulée),_fp,0.0,False,0.0
+34.4,brouillard (simulé),éloigné,24.0,True,
+34.4,brouillard (simulé),_fp,0.0,False,0.0
+34.6,jour,éloigné,24.0,True,
+34.6,jour,_fp,0.0,False,0.0
+34.6,nuit (simulée),éloigné,24.0,False,
+34.6,nuit (simulée),_fp,0.0,False,0.0
+34.6,pluie (simulée),éloigné,24.0,False,
+34.6,pluie (simulée),_fp,0.0,False,0.0
+34.6,brouillard (simulé),éloigné,24.0,True,
+34.6,brouillard (simulé),_fp,0.0,False,0.0
+34.8,jour,éloigné,25.0,True,
+34.8,jour,_fp,0.0,False,0.0
+34.8,nuit (simulée),éloigné,25.0,False,
+34.8,nuit (simulée),_fp,0.0,False,0.0
+34.8,pluie (simulée),éloigné,25.0,True,
+34.8,pluie (simulée),_fp,0.0,False,0.0
+34.8,brouillard (simulé),éloigné,25.0,True,
+34.8,brouillard (simulé),_fp,0.0,False,0.0
+35.0,jour,éloigné,25.0,True,
+35.0,jour,_fp,0.0,False,0.0
+35.0,nuit (simulée),éloigné,25.0,False,
+35.0,nuit (simulée),_fp,0.0,False,0.0
+35.0,pluie (simulée),éloigné,25.0,True,
+35.0,pluie (simulée),_fp,0.0,False,0.0
+35.0,brouillard (simulé),éloigné,25.0,True,
+35.0,brouillard (simulé),_fp,0.0,False,0.0
+35.2,jour,éloigné,26.0,True,
+35.2,jour,éloigné,19.0,True,
+35.2,jour,_fp,0.0,False,0.0
+35.2,nuit (simulée),éloigné,26.0,False,
+35.2,nuit (simulée),éloigné,19.0,False,
+35.2,nuit (simulée),_fp,0.0,False,0.0
+35.2,pluie (simulée),éloigné,26.0,True,
+35.2,pluie (simulée),éloigné,19.0,False,
+35.2,pluie (simulée),_fp,0.0,False,0.0
+35.2,brouillard (simulé),éloigné,26.0,True,
+35.2,brouillard (simulé),éloigné,19.0,False,
+35.2,brouillard (simulé),_fp,0.0,False,0.0
+35.4,jour,éloigné,27.0,True,
+35.4,jour,éloigné,20.0,True,
+35.4,jour,_fp,0.0,False,0.0
+35.4,nuit (simulée),éloigné,27.0,False,
+35.4,nuit (simulée),éloigné,20.0,False,
+35.4,nuit (simulée),_fp,0.0,False,0.0
+35.4,pluie (simulée),éloigné,27.0,True,
+35.4,pluie (simulée),éloigné,20.0,False,
+35.4,pluie (simulée),_fp,0.0,False,0.0
+35.4,brouillard (simulé),éloigné,27.0,True,
+35.4,brouillard (simulé),éloigné,20.0,True,
+35.4,brouillard (simulé),_fp,0.0,False,0.0
+35.6,jour,éloigné,26.0,True,
+35.6,jour,éloigné,18.0,True,
+35.6,jour,_fp,0.0,False,0.0
+35.6,nuit (simulée),éloigné,26.0,False,
+35.6,nuit (simulée),éloigné,18.0,True,
+35.6,nuit (simulée),_fp,0.0,False,0.0
+35.6,pluie (simulée),éloigné,26.0,True,
+35.6,pluie (simulée),éloigné,18.0,True,
+35.6,pluie (simulée),_fp,0.0,False,0.0
+35.6,brouillard (simulé),éloigné,26.0,True,
+35.6,brouillard (simulé),éloigné,18.0,True,
+35.6,brouillard (simulé),_fp,0.0,False,0.0
+35.8,jour,éloigné,26.0,True,
+35.8,jour,éloigné,18.0,True,
+35.8,jour,_fp,0.0,False,0.0
+35.8,nuit (simulée),éloigné,26.0,True,
+35.8,nuit (simulée),éloigné,18.0,True,
+35.8,nuit (simulée),_fp,0.0,False,0.0
+35.8,pluie (simulée),éloigné,26.0,True,
+35.8,pluie (simulée),éloigné,18.0,True,
+35.8,pluie (simulée),_fp,0.0,False,0.0
+35.8,brouillard (simulé),éloigné,26.0,True,
+35.8,brouillard (simulé),éloigné,18.0,True,
+35.8,brouillard (simulé),_fp,0.0,False,0.0
+36.0,jour,éloigné,25.0,True,
+36.0,jour,éloigné,18.0,False,
+36.0,jour,_fp,0.0,False,1.0
+36.0,nuit (simulée),éloigné,25.0,False,
+36.0,nuit (simulée),éloigné,18.0,False,
+36.0,nuit (simulée),_fp,0.0,False,1.0
+36.0,pluie (simulée),éloigné,25.0,True,
+36.0,pluie (simulée),éloigné,18.0,False,
+36.0,pluie (simulée),_fp,0.0,False,1.0
+36.0,brouillard (simulé),éloigné,25.0,True,
+36.0,brouillard (simulé),éloigné,18.0,False,
+36.0,brouillard (simulé),_fp,0.0,False,1.0
+36.2,jour,éloigné,32.0,True,
+36.2,jour,éloigné,19.0,True,
+36.2,jour,_fp,0.0,False,0.0
+36.2,nuit (simulée),éloigné,32.0,False,
+36.2,nuit (simulée),éloigné,19.0,True,
+36.2,nuit (simulée),_fp,0.0,False,0.0
+36.2,pluie (simulée),éloigné,32.0,True,
+36.2,pluie (simulée),éloigné,19.0,True,
+36.2,pluie (simulée),_fp,0.0,False,0.0
+36.2,brouillard (simulé),éloigné,32.0,True,
+36.2,brouillard (simulé),éloigné,19.0,True,
+36.2,brouillard (simulé),_fp,0.0,False,0.0
+36.4,jour,éloigné,33.0,True,
+36.4,jour,éloigné,20.0,True,
+36.4,jour,_fp,0.0,False,0.0
+36.4,nuit (simulée),éloigné,33.0,True,
+36.4,nuit (simulée),éloigné,20.0,True,
+36.4,nuit (simulée),_fp,0.0,False,1.0
+36.4,pluie (simulée),éloigné,33.0,True,
+36.4,pluie (simulée),éloigné,20.0,True,
+36.4,pluie (simulée),_fp,0.0,False,0.0
+36.4,brouillard (simulé),éloigné,33.0,True,
+36.4,brouillard (simulé),éloigné,20.0,True,
+36.4,brouillard (simulé),_fp,0.0,False,0.0
+36.6,jour,éloigné,34.0,True,
+36.6,jour,éloigné,20.0,True,
+36.6,jour,_fp,0.0,False,0.0
+36.6,nuit (simulée),éloigné,34.0,True,
+36.6,nuit (simulée),éloigné,20.0,True,
+36.6,nuit (simulée),_fp,0.0,False,0.0
+36.6,pluie (simulée),éloigné,34.0,True,
+36.6,pluie (simulée),éloigné,20.0,True,
+36.6,pluie (simulée),_fp,0.0,False,0.0
+36.6,brouillard (simulé),éloigné,34.0,True,
+36.6,brouillard (simulé),éloigné,20.0,True,
+36.6,brouillard (simulé),_fp,0.0,False,0.0
+36.8,jour,éloigné,35.0,True,
+36.8,jour,éloigné,21.0,True,
+36.8,jour,_fp,0.0,False,0.0
+36.8,nuit (simulée),éloigné,35.0,True,
+36.8,nuit (simulée),éloigné,21.0,False,
+36.8,nuit (simulée),_fp,0.0,False,0.0
+36.8,pluie (simulée),éloigné,35.0,True,
+36.8,pluie (simulée),éloigné,21.0,True,
+36.8,pluie (simulée),_fp,0.0,False,0.0
+36.8,brouillard (simulé),éloigné,35.0,True,
+36.8,brouillard (simulé),éloigné,21.0,True,
+36.8,brouillard (simulé),_fp,0.0,False,0.0
+37.0,jour,éloigné,35.0,True,
+37.0,jour,éloigné,21.0,True,
+37.0,jour,_fp,0.0,False,0.0
+37.0,nuit (simulée),éloigné,35.0,True,
+37.0,nuit (simulée),éloigné,21.0,False,
+37.0,nuit (simulée),_fp,0.0,False,0.0
+37.0,pluie (simulée),éloigné,35.0,True,
+37.0,pluie (simulée),éloigné,21.0,True,
+37.0,pluie (simulée),_fp,0.0,False,0.0
+37.0,brouillard (simulé),éloigné,35.0,True,
+37.0,brouillard (simulé),éloigné,21.0,True,
+37.0,brouillard (simulé),_fp,0.0,False,0.0
+37.2,jour,éloigné,36.0,True,
+37.2,jour,éloigné,21.0,True,
+37.2,jour,_fp,0.0,False,0.0
+37.2,nuit (simulée),éloigné,36.0,False,
+37.2,nuit (simulée),éloigné,21.0,False,
+37.2,nuit (simulée),_fp,0.0,False,0.0
+37.2,pluie (simulée),éloigné,36.0,True,
+37.2,pluie (simulée),éloigné,21.0,True,
+37.2,pluie (simulée),_fp,0.0,False,0.0
+37.2,brouillard (simulé),éloigné,36.0,True,
+37.2,brouillard (simulé),éloigné,21.0,True,
+37.2,brouillard (simulé),_fp,0.0,False,0.0
+37.4,jour,éloigné,37.0,True,
+37.4,jour,éloigné,22.0,True,
+37.4,jour,_fp,0.0,False,0.0
+37.4,nuit (simulée),éloigné,37.0,True,
+37.4,nuit (simulée),éloigné,22.0,False,
+37.4,nuit (simulée),_fp,0.0,False,0.0
+37.4,pluie (simulée),éloigné,37.0,True,
+37.4,pluie (simulée),éloigné,22.0,True,
+37.4,pluie (simulée),_fp,0.0,False,0.0
+37.4,brouillard (simulé),éloigné,37.0,True,
+37.4,brouillard (simulé),éloigné,22.0,True,
+37.4,brouillard (simulé),_fp,0.0,False,0.0
+37.6,jour,intermédiaire,39.0,True,
+37.6,jour,éloigné,22.0,True,
+37.6,jour,_fp,0.0,False,0.0
+37.6,nuit (simulée),intermédiaire,39.0,True,
+37.6,nuit (simulée),éloigné,22.0,True,
+37.6,nuit (simulée),_fp,0.0,False,0.0
+37.6,pluie (simulée),intermédiaire,39.0,True,
+37.6,pluie (simulée),éloigné,22.0,True,
+37.6,pluie (simulée),_fp,0.0,False,1.0
+37.6,brouillard (simulé),intermédiaire,39.0,True,
+37.6,brouillard (simulé),éloigné,22.0,True,
+37.6,brouillard (simulé),_fp,0.0,False,0.0
+37.8,jour,intermédiaire,40.0,True,
+37.8,jour,éloigné,22.0,True,
+37.8,jour,_fp,0.0,False,0.0
+37.8,nuit (simulée),intermédiaire,40.0,True,
+37.8,nuit (simulée),éloigné,22.0,True,
+37.8,nuit (simulée),_fp,0.0,False,0.0
+37.8,pluie (simulée),intermédiaire,40.0,True,
+37.8,pluie (simulée),éloigné,22.0,True,
+37.8,pluie (simulée),_fp,0.0,False,0.0
+37.8,brouillard (simulé),intermédiaire,40.0,True,
+37.8,brouillard (simulé),éloigné,22.0,True,
+37.8,brouillard (simulé),_fp,0.0,False,0.0
+38.0,jour,intermédiaire,41.0,True,
+38.0,jour,éloigné,22.0,True,
+38.0,jour,_fp,0.0,False,0.0
+38.0,nuit (simulée),intermédiaire,41.0,True,
+38.0,nuit (simulée),éloigné,22.0,False,
+38.0,nuit (simulée),_fp,0.0,False,0.0
+38.0,pluie (simulée),intermédiaire,41.0,True,
+38.0,pluie (simulée),éloigné,22.0,True,
+38.0,pluie (simulée),_fp,0.0,False,0.0
+38.0,brouillard (simulé),intermédiaire,41.0,True,
+38.0,brouillard (simulé),éloigné,22.0,True,
+38.0,brouillard (simulé),_fp,0.0,False,0.0
+38.2,jour,intermédiaire,42.0,True,
+38.2,jour,éloigné,24.0,True,
+38.2,jour,_fp,0.0,False,0.0
+38.2,nuit (simulée),intermédiaire,42.0,True,
+38.2,nuit (simulée),éloigné,24.0,True,
+38.2,nuit (simulée),_fp,0.0,False,0.0
+38.2,pluie (simulée),intermédiaire,42.0,True,
+38.2,pluie (simulée),éloigné,24.0,True,
+38.2,pluie (simulée),_fp,0.0,False,0.0
+38.2,brouillard (simulé),intermédiaire,42.0,True,
+38.2,brouillard (simulé),éloigné,24.0,True,
+38.2,brouillard (simulé),_fp,0.0,False,0.0
+38.4,jour,intermédiaire,44.0,True,
+38.4,jour,éloigné,25.0,True,
+38.4,jour,_fp,0.0,False,0.0
+38.4,nuit (simulée),intermédiaire,44.0,True,
+38.4,nuit (simulée),éloigné,25.0,True,
+38.4,nuit (simulée),_fp,0.0,False,0.0
+38.4,pluie (simulée),intermédiaire,44.0,True,
+38.4,pluie (simulée),éloigné,25.0,True,
+38.4,pluie (simulée),_fp,0.0,False,0.0
+38.4,brouillard (simulé),intermédiaire,44.0,True,
+38.4,brouillard (simulé),éloigné,25.0,True,
+38.4,brouillard (simulé),_fp,0.0,False,0.0
+38.6,jour,intermédiaire,45.0,True,
+38.6,jour,éloigné,25.0,True,
+38.6,jour,_fp,0.0,False,0.0
+38.6,nuit (simulée),intermédiaire,45.0,True,
+38.6,nuit (simulée),éloigné,25.0,True,
+38.6,nuit (simulée),_fp,0.0,False,0.0
+38.6,pluie (simulée),intermédiaire,45.0,True,
+38.6,pluie (simulée),éloigné,25.0,True,
+38.6,pluie (simulée),_fp,0.0,False,0.0
+38.6,brouillard (simulé),intermédiaire,45.0,True,
+38.6,brouillard (simulé),éloigné,25.0,True,
+38.6,brouillard (simulé),_fp,0.0,False,0.0
+38.8,jour,intermédiaire,47.0,True,
+38.8,jour,éloigné,26.0,True,
+38.8,jour,_fp,0.0,False,0.0
+38.8,nuit (simulée),intermédiaire,47.0,True,
+38.8,nuit (simulée),éloigné,26.0,True,
+38.8,nuit (simulée),_fp,0.0,False,0.0
+38.8,pluie (simulée),intermédiaire,47.0,True,
+38.8,pluie (simulée),éloigné,26.0,True,
+38.8,pluie (simulée),_fp,0.0,False,0.0
+38.8,brouillard (simulé),intermédiaire,47.0,True,
+38.8,brouillard (simulé),éloigné,26.0,True,
+38.8,brouillard (simulé),_fp,0.0,False,0.0
+39.0,jour,intermédiaire,49.0,True,
+39.0,jour,éloigné,26.0,True,
+39.0,jour,_fp,0.0,False,0.0
+39.0,nuit (simulée),intermédiaire,49.0,False,
+39.0,nuit (simulée),éloigné,26.0,True,
+39.0,nuit (simulée),_fp,0.0,False,0.0
+39.0,pluie (simulée),intermédiaire,49.0,True,
+39.0,pluie (simulée),éloigné,26.0,True,
+39.0,pluie (simulée),_fp,0.0,False,0.0
+39.0,brouillard (simulé),intermédiaire,49.0,True,
+39.0,brouillard (simulé),éloigné,26.0,True,
+39.0,brouillard (simulé),_fp,0.0,False,0.0
+39.2,jour,intermédiaire,51.0,True,
+39.2,jour,éloigné,27.0,True,
+39.2,jour,_fp,0.0,False,0.0
+39.2,nuit (simulée),intermédiaire,51.0,True,
+39.2,nuit (simulée),éloigné,27.0,True,
+39.2,nuit (simulée),_fp,0.0,False,1.0
+39.2,pluie (simulée),intermédiaire,51.0,True,
+39.2,pluie (simulée),éloigné,27.0,True,
+39.2,pluie (simulée),_fp,0.0,False,0.0
+39.2,brouillard (simulé),intermédiaire,51.0,False,
+39.2,brouillard (simulé),éloigné,27.0,True,
+39.2,brouillard (simulé),_fp,0.0,False,0.0
+39.4,jour,intermédiaire,49.0,True,
+39.4,jour,éloigné,27.0,True,
+39.4,jour,_fp,0.0,False,0.0
+39.4,nuit (simulée),intermédiaire,49.0,True,
+39.4,nuit (simulée),éloigné,27.0,True,
+39.4,nuit (simulée),_fp,0.0,False,0.0
+39.4,pluie (simulée),intermédiaire,49.0,True,
+39.4,pluie (simulée),éloigné,27.0,True,
+39.4,pluie (simulée),_fp,0.0,False,0.0
+39.4,brouillard (simulé),intermédiaire,49.0,True,
+39.4,brouillard (simulé),éloigné,27.0,True,
+39.4,brouillard (simulé),_fp,0.0,False,0.0
+39.6,jour,intermédiaire,53.0,True,
+39.6,jour,éloigné,28.0,True,
+39.6,jour,_fp,0.0,False,0.0
+39.6,nuit (simulée),intermédiaire,53.0,True,
+39.6,nuit (simulée),éloigné,28.0,True,
+39.6,nuit (simulée),_fp,0.0,False,0.0
+39.6,pluie (simulée),intermédiaire,53.0,True,
+39.6,pluie (simulée),éloigné,28.0,True,
+39.6,pluie (simulée),_fp,0.0,False,1.0
+39.6,brouillard (simulé),intermédiaire,53.0,True,
+39.6,brouillard (simulé),éloigné,28.0,True,
+39.6,brouillard (simulé),_fp,0.0,False,0.0
+39.8,jour,intermédiaire,56.0,True,
+39.8,jour,éloigné,28.0,True,
+39.8,jour,_fp,0.0,False,0.0
+39.8,nuit (simulée),intermédiaire,56.0,True,
+39.8,nuit (simulée),éloigné,28.0,True,
+39.8,nuit (simulée),_fp,0.0,False,0.0
+39.8,pluie (simulée),intermédiaire,56.0,True,
+39.8,pluie (simulée),éloigné,28.0,True,
+39.8,pluie (simulée),_fp,0.0,False,0.0
+39.8,brouillard (simulé),intermédiaire,56.0,True,
+39.8,brouillard (simulé),éloigné,28.0,True,
+39.8,brouillard (simulé),_fp,0.0,False,0.0
+40.0,jour,intermédiaire,64.0,True,
+40.0,jour,éloigné,32.0,True,
+40.0,jour,_fp,0.0,False,0.0
+40.0,nuit (simulée),intermédiaire,64.0,True,
+40.0,nuit (simulée),éloigné,32.0,True,
+40.0,nuit (simulée),_fp,0.0,False,0.0
+40.0,pluie (simulée),intermédiaire,64.0,True,
+40.0,pluie (simulée),éloigné,32.0,True,
+40.0,pluie (simulée),_fp,0.0,False,1.0
+40.0,brouillard (simulé),intermédiaire,64.0,True,
+40.0,brouillard (simulé),éloigné,32.0,True,
+40.0,brouillard (simulé),_fp,0.0,False,0.0

@@ -1,0 +1,27 @@
+Résumé des performances (démonstration QUALITATIVE : la vidéo n'a pas de vérité terrain,
+donc ni précision, ni rappel, ni F1, ni mAP ne sont calculés ici).
+
+Images traitées : 914 (92.0 s de vidéo à 9.9 img/s)
+Matériel : CPU (Claude, test) | YOLO11n 1280 px, seuil 0.1
+Temps YOLO par image : médiane 212.4 ms, 95e centile 240.2 ms
+Temps total par image : médiane 281.1 ms (3.6 img/s hors dessin)
+
+Détections (toutes images confondues) :
+  car : 7515
+  feu eteint : 3426
+  pieton : 1710
+  truck : 674
+  bus : 314
+  feu orange : 250
+  cycliste : 69
+  feu rouge : 42
+  feu vert : 36
+
+Pistes de piétons / cyclistes distinctes : 118
+
+États de l'AEB virtuel (règle de démonstration, images) :
+  NORMAL : 857 (94%)
+  WARNING : 57 (6%)
+
+Rappel : véhicules, feux et cyclistes sont des classes du même modèle mais ne sont pas évalués dans le rapport ;
+les panneaux (GTSRB, allemands) ne valent rien sur des panneaux nord-américains.

@@ -1,7 +1,5 @@
 # Système intelligent de surveillance routière (ADAS)
 
-**INFO-CV401 · Polytech Intl · IRM_2-1 — GATAA Ichrak, GUERMASSI Khadija**
-
 > **English summary.** A camera-based driver-assistance pipeline built for a computer vision course: lane detection, traffic sign recognition, pedestrian and cyclist detection, and a fused dashboard. Every module compares a classical method with a deep-learning one, every setting is chosen on a validation set, and every number below comes from a held-out test set. Five extensions add traffic lights, brake lights, tracking with camera-motion compensation, speed-limit memory and camera + LiDAR fusion, plus an MLOps layer (drift detection, active learning, validation gate, MLflow). The whole pipeline runs end to end in one Kaggle notebook.
 
 ## Résultats principaux (version 12, ensemble de test)
@@ -34,7 +32,33 @@ Version 12 du notebook = version Kaggle n° 15 (les versions Kaggle 13 et 14 ont
 
 Robustesse sur le test principal (150 images par condition) : jour 0,641 [0,61–0,67] · nuit 0,599 [0,56–0,64] · circulation dense 0,696 [0,68–0,72] · pluie simulée 0,638 [0,61–0,67] · brouillard simulé 0,628 [0,59–0,66].
 
-Tous les tableaux produits par le notebook (version 12) sont dans [`results/tableaux/`](results/tableaux/), les figures dans [`results/figures/`](results/figures/), le rapport dans [`docs/`](docs/).
+Tous les tableaux produits par le notebook (version 12) sont dans [`results/tableaux/`](results/tableaux/), les figures dans [`results/figures/`](results/figures/), le rapport et la présentation de soutenance dans [`docs/`](docs/).
+
+## Le système en exécution
+
+| Démonstration | Ce qu'elle fait | Dossier |
+|---|---|---|
+| **Google Colab (GPU T4)** | Le système complet sur une vidéo MP4 (fichier, Drive ou lien) : voies, usagers suivis, position prévue à 1 s, feux, feux stop, alertes, temps de chaque module. Rien n'est réentraîné : les fonctions sont lues dans `projet_cv401.ipynb`. Sortie : vidéo annotée, journal CSV, résumé | [`demo_colab/`](demo_colab/) |
+| **ONNX sur processeur** | YOLO11n exporté en ONNX (10 Mo, NMS incluse), sans PyTorch, environ 9 images/s à 640 px ; affiche la vérité terrain et le rappel en direct sur la vidéo de la ville simulée | [`demo_onnx/`](demo_onnx/) |
+| **Vidéos** | Ville simulée avec vérité terrain, pipeline complet, extraits d'une vraie caméra embarquée et de GTA 6 de nuit | [`videos/`](videos/) |
+
+Les vidéos sans vérité terrain sont qualitatives. L'« AEB virtuel » des démonstrations est une règle d'affichage (usager proche dans le couloir pendant 0,2 s), pas un freinage évalué : il ne connaît ni la vitesse ni la distance.
+
+## Tests hors du notebook : une ville simulée avec vérité terrain
+
+Le dossier [`tests/banc_3d/`](tests/banc_3d/) contient une ville construite dans Gazebo Harmonic, où le simulateur donne la boîte exacte de chaque objet. Piétons : rappel 0,962 de jour, aucune fausse alerte sur 201 images ; freinage en boucle fermée : arrêt à environ 13,5 m. Surtout, le banc a révélé que M3 ne localisait **aucun** des 86 panneaux : l'ouverture morphologique 5 × 5 efface l'anneau rouge des petits panneaux. Détails : [`tests/LISEZMOI.md`](tests/LISEZMOI.md).
+
+## Après la soutenance : améliorations mesurées
+
+| Faiblesse | Changement | Résultat | Statut |
+|---|---|---|---|
+| M3 ne localise pas les petits panneaux | Sans l'ouverture 5 × 5 | Panneaux ≥ 25 px : 0 % → **93,3 %** (banc 3D) | Gardé |
+| M3 voit des panneaux sur des piétons, véhicules, feux | Rejet des candidats situés dans une boîte YOLO | Faux panneaux : 34 → **3** (banc 3D) | Gardé |
+| M3 lent | Appel direct du CNN au lieu de `predict()` | Classement : 63 → **22 ms** (CPU) | Gardé |
+| Piétons lointains | Image entière à 1 600 ou 1 920 px ; passes zoomées sur l'horizon ou en tuiles | Passes zoomées : **négatif** sur le banc 3D (précision 0,626 → 0,436, rappel sans gain) | À mesurer sur BDD100K (notebook Kaggle prêt) |
+| Feux (67,9 %) | Petit CNN appris | — | Notebook Kaggle prêt |
+
+Détails, correction et notebook Kaggle de mesure : [`ameliorations/LISEZMOI.md`](ameliorations/LISEZMOI.md). La démo Colab utilise la version corrigée de M3 (`signs_v2=True`).
 
 ## Démonstration en une commande
 
@@ -64,7 +88,7 @@ Les poids du CNN des panneaux et du MobileNetV2 (50 Mo) ne sont pas dans le dép
 
 ## Méthode
 
-- **Validation puis test.** Chaque réglage (seuil, taille d'image, règle d'alerte, prétraitement) est choisi sur un ensemble de validation, puis mesuré une seule fois sur le test. Pour GTSRB, les images d'un même panneau filmé restent du même côté du découpage, pour éviter la fuite de données.
+- **Validation puis test.** Chaque réglage (seuil, taille d'image, règle d'alerte, prétraitement) est choisi sur un ensemble de validation ; le test ne sert qu'à mesurer, jamais à choisir. Pour GTSRB, les images d'un même panneau filmé restent du même côté du découpage, pour éviter la fuite de données.
 - **Coût des erreurs.** Un piéton manqué coûte 5 fois plus qu'une fausse alerte : les seuils minimisent `5 × manqués + 1 × fausses alertes`, pas l'accuracy.
 - **Mesurer avant de corriger, et garder les résultats négatifs ou instables.** Exemples tirés du notebook :
   - Le prétraitement M1 fait baisser le F1 de YOLO en validation (nuit : 0,676 → 0,616) et sur le test dans 4 conditions sur 5 (égal dans la 5e) : il est retiré devant YOLO.
@@ -86,9 +110,14 @@ results/figures/          figures principales
 results/evaluation_manuelle/  vérification à la main des feux et du freinage
 results/yolo_entrainement/    courbes d'entraînement de YOLO11n, listes des images d'entraînement et de validation
 mlops/                    détection de dérive (Evidently), journal MLflow, décision de réentraînement
-docs/                     rapport (PDF)
+demo_colab/               le système complet sur une vidéo, dans Google Colab
+demo_onnx/                démo ONNX sur processeur, avec vérité terrain
+videos/                   vidéos de démonstration (et sources des extraits)
+tests/banc_3d/            ville simulée Gazebo : monde, scripts, résultats
+tests/videos_reelles/     journaux des démonstrations sur vidéos réelles
+ameliorations/            améliorations après la soutenance, leurs mesures, notebook Kaggle
+docs/                     rapport et présentation de soutenance (PDF)
 ```
-
 ## Limites connues
 
 - Les modèles publiés sur BDD100K trouvent environ 60 % des personnes. La porte de validation de la détection exige donc un rappel ≥ 0,80 sur les piétons proches (90,5 % atteint), et non F1 ≥ 0,80.
@@ -96,10 +125,15 @@ docs/                     rapport (PDF)
 - À 2 s, aucune méthode de prédiction ne bat nettement l'hypothèse « piéton immobile ».
 - La nuit coûte environ 4 points dans les deux mesures (test principal : 0,641 contre 0,599 ; conditions réelles : 0,689 contre 0,646), mais l'intervalle de l'écart contient 0 : ce n'est pas prouvé. Seule la pluie de nuit est nettement plus difficile que le jour clair.
 - Le seuil bas (0,10) trouve plus de piétons mais donne une précision de 0,55 : environ une détection sur deux est une fausse alerte.
-- Les feux : 67,9 % justes seulement ; « vert » est souvent lu « éteint » et « éteint » lu « orange ». Les règles de couleur HSV ne suffisent pas, il faudrait un classifieur appris.
+- Les feux : 67,9 % justes seulement ; « vert » est souvent lu « éteint » et « éteint » lu « orange ». Les règles de couleur HSV ne suffisent pas : un classifieur appris est prêt à être mesuré (`ameliorations/`).
+- La localisation des panneaux du notebook rate les petits panneaux et prend des vêtements ou des feux arrière pour des panneaux ; corrigée dans `ameliorations/` et la démo Colab, mesurée seulement sur le banc 3D.
+- Le système complet n'est pas en temps réel : 182 ms par image sur T4 dans le notebook (132 ms sans les panneaux sur Colab).
+- Rien n'a été validé sur un vrai véhicule.
 
-## Équipe et usage de l'IA
-
-Groupe IRM_2-1 : GATAA Ichrak, GUERMASSI Khadija.
+## Usage de l'IA
 
 Le code et la rédaction ont été réalisés avec l'aide d'un assistant IA (Claude, Anthropic). Les choix de méthode, les exécutions et la vérification des résultats sont les nôtres.
+
+---
+
+© 2026 Ichrak Gataa. Voir [LICENSE](LICENSE).
